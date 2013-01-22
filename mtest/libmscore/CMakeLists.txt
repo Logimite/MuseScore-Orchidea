@@ -12,7 +12,7 @@
 #=============================================================================
 
 subdirs(
-      hairpin note compat link measure beam split join
+      hairpin note compat link measure beam split join pitchsplit
       timesig layout element midi dynamic plugins copypaste
       )
 
