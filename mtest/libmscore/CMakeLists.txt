@@ -13,7 +13,7 @@
 
 subdirs(
       hairpin note compat link measure beam split join splitstaff
-      timesig layout element midi dynamic plugins copypaste
+      timesig layout element midi dynamic plugins copypaste tuplet
       )
 
 # midi - does not work
