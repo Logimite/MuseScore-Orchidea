@@ -171,7 +171,6 @@ set(_qt_modules
   WebKitWidgets
   Sql
   OpenGL
-  V8
 )
 
 foreach(_module ${_qt_modules})
