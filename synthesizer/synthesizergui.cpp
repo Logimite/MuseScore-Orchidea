@@ -17,18 +17,9 @@
 //   SynthesizerGui
 //---------------------------------------------------------
 
-SynthesizerGui::SynthesizerGui()
+SynthesizerGui::SynthesizerGui(Synthesizer* s)
    : QWidget(0)
       {
-      }
-
-//---------------------------------------------------------
-//   init
-//---------------------------------------------------------
-
-void SynthesizerGui::init(Synthesizer* s, double sr)
-      {
       _synthesizer = s;
-      if (_synthesizer)
-            _synthesizer->init(sr);
       }
+
