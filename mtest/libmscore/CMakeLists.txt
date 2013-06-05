@@ -14,7 +14,7 @@
 subdirs(
       hairpin note compat link measure beam split join splitstaff
       timesig layout element midi dynamic plugins copypaste tuplet
-      repeat concertpitch keysig
+      repeat concertpitch keysig clef
       )
 
 # midi - does not work
