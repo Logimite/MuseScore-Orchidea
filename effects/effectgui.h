@@ -21,7 +21,7 @@ class Effect;
 //   EffectGui
 //---------------------------------------------------------
 
-class EffectGui : public QQuickView {
+class EffectGui : public QWidget {
       Q_OBJECT
       Effect* _effect;
 
@@ -32,8 +32,7 @@ class EffectGui : public QQuickView {
       void valueChanged(const QString& name, qreal);
 
    public:
-      EffectGui(Effect*);
-      ~EffectGui();
+      EffectGui(Effect*, QWidget* parent = 0);
       void init(QUrl& url);
       Effect* effect() const    { return _effect; }
       virtual void updateValues();
