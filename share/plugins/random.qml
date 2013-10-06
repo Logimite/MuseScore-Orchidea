@@ -4,7 +4,19 @@ import MuseScore 1.0
 MuseScore {
       version:  "1.0"
       description: "Create random score."
-      menuPath: "Plugins.createscore"
+      menuPath: "Plugins.random"
+
+      function addNote(key, cursor) {
+            var cdur = [ 0, 2, 4, 5, 7, 9, 11 ];
+            //           c  g  d  e
+            var keyo = [ 0, 7, 2, 4 ];
+
+            var idx    = Math.random() * 6;
+            var octave = Math.floor(Math.random() * 2);
+            var pitch  = cdur[Math.floor(idx)] + octave * 12 + 60;
+            var pitch  = pitch + keyo[key];
+            cursor.addNote(pitch);
+            }
 
       onRun: {
             var measures    = 18;
@@ -36,20 +48,22 @@ MuseScore {
             cursor.rewind(0);
             cursor.setDuration(1, denominator);
 
-            var cdur = [ 0, 2, 4, 5, 7, 9, 11 ];
-            //           c  g  d  e
-            var keyo = [ 0, 7, 2, 4 ];
-
             var realMeasures = Math.floor((measures * 4 + numerator - 1) / numerator);
             console.log(realMeasures);
             var notes = realMeasures * numerator;
 
             for (var i = 0; i < notes; ++i) {
-                var idx    = Math.random() * 6;
-                var octave = Math.floor(Math.random() * 2);
-                var pitch  = cdur[Math.floor(idx)] + octave * 12 + 60;
-                var pitch  = pitch + keyo[key];
-                var note   = cursor.addNote(pitch);
+
+                if (Math.random() < 0.5) {
+                    cursor.setDuration(1, 8);
+                    addNote(key, cursor);
+                    cursor.next();
+                    addNote(key, cursor);
+                    }
+                else {
+                    cursor.setDuration(1, 4);
+                    addNote(key, cursor);
+                    }
                 if (i % 12 == 11) {
                     var lb = newElement(Element.LAYOUT_BREAK);
                     lb.layoutBreakType = LayoutBreak.LINE;
