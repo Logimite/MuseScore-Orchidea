@@ -12,7 +12,7 @@
 #=============================================================================
 
 subdirs(
-      beam clef compat concertpitch copypaste copypastesymbollist dynamic element
+      beam chordsymbol clef compat concertpitch copypaste copypastesymbollist dynamic element
       hairpin join keysig layout link measure midi note plugins repeat split
       splitstaff timesig tuplet
       )
