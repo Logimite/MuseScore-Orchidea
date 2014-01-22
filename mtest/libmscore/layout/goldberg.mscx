@@ -66,7 +66,7 @@
         <valign>top</valign>
         <offsetType>spatium</offsetType>
         <name>Frame</name>
-        <family>FreeSerifMscore</family>
+        <family>FreeSerif</family>
         <size>12</size>
         </TextStyle>
       <TextStyle>
@@ -326,13 +326,13 @@ p, li { white-space: pre-wrap; }
           <xoffset>0</xoffset>
           <yoffset>-4</yoffset>
           <offsetType>spatium</offsetType>
-          <family>FreeSerifMscore</family>
+          <family>FreeSerif</family>
           <size>24</size>
           <sizeIsSpatiumDependent>1</sizeIsSpatiumDependent>
           <html-data>
 <html><head><meta name="qrichtext" content="1" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><style type="text/css">
 p, li { white-space: pre-wrap; }
-</style></head><body style=" font-family:'FreeSerifMscore'; font-size:21.7701pt; font-weight:400; font-style:normal;">
+</style></head><body style=" font-family:'FreeSerif'; font-size:21.7701pt; font-weight:400; font-style:normal;">
 <p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:23pt;">ARIA</span></p></body></html>
             </html-data>
           </Text>
@@ -342,13 +342,13 @@ p, li { white-space: pre-wrap; }
           <xoffset>0</xoffset>
           <yoffset>-4</yoffset>
           <offsetType>spatium</offsetType>
-          <family>FreeSerifMscore</family>
+          <family>FreeSerif</family>
           <size>12</size>
           <sizeIsSpatiumDependent>1</sizeIsSpatiumDependent>
           <html-data>
 <html><head><meta name="qrichtext" content="1" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><style type="text/css">
 p, li { white-space: pre-wrap; }
-</style></head><body style=" font-family:'FreeSerifMscore'; font-size:10.885pt; font-weight:400; font-style:normal;">
+</style></head><body style=" font-family:'FreeSerif'; font-size:10.885pt; font-weight:400; font-style:normal;">
 <p align="right" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:11pt;">BWV 988</span></p></body></html>
             </html-data>
           </Text>
@@ -358,13 +358,13 @@ p, li { white-space: pre-wrap; }
           <xoffset>0</xoffset>
           <yoffset>10</yoffset>
           <offsetType>absolute</offsetType>
-          <family>FreeSerifMscore</family>
+          <family>FreeSerif</family>
           <size>14</size>
           <sizeIsSpatiumDependent>1</sizeIsSpatiumDependent>
           <html-data>
 <html><head><meta name="qrichtext" content="1" /><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><style type="text/css">
 p, li { white-space: pre-wrap; }
-</style></head><body style=" font-family:'FreeSerifMscore'; font-size:12.6992pt; font-weight:400; font-style:normal;">
+</style></head><body style=" font-family:'FreeSerif'; font-size:12.6992pt; font-weight:400; font-style:normal;">
 <p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:13pt;">mit verschiedenen Veränderungen für Cembalo mit 2 Manualen</span></p>
 <p align="center" style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-size:13pt;">(Goldberg-Variationen)</span></p></body></html>
             </html-data>
