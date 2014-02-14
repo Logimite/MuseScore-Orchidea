@@ -14,7 +14,7 @@
 subdirs(
       barline beam chordsymbol clef clef_courtesy compat concertpitch copypaste
       copypastesymbollist dynamic element hairpin join keysig layout parts measure midi
-      note plugins repeat split splitstaff timesig transpose tuplet
+      note plugins repeat split splitstaff timesig transpose tuplet text
       )
 
 
