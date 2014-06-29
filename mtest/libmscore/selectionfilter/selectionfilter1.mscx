@@ -121,6 +121,10 @@
             <tpc>14</tpc>
             </Note>
           </Chord>
+        <HairPin id="2">
+          <subtype>0</subtype>
+          <veloChange>10</veloChange>
+          </HairPin>
         <Chord>
           <durationType>quarter</durationType>
           <Note>
@@ -135,6 +139,7 @@
             <tpc>18</tpc>
             </Note>
           </Chord>
+        <endSpanner id="2"/>
         <Chord>
           <durationType>quarter</durationType>
           <Note>
