@@ -54,7 +54,12 @@
       <trackName>E-Gt</trackName>
       <Instrument>
         <longName pos="0">Electric Guitar</longName>
-        <trackName></trackName>
+        <shortName pos="0">El. Guit.</shortName>
+        <trackName>Electric Guitar</trackName>
+        <minPitchP>40</minPitchP>
+        <maxPitchP>86</maxPitchP>
+        <minPitchA>40</minPitchA>
+        <maxPitchA>86</maxPitchA>
         <StringData>
           <frets>21</frets>
           <string>40</string>
@@ -64,7 +69,24 @@
           <string>59</string>
           <string>64</string>
           </StringData>
+        <Articulation>
+          <velocity>100</velocity>
+          <gateTime>100</gateTime>
+          </Articulation>
+        <Articulation name="staccato">
+          <velocity>100</velocity>
+          <gateTime>50</gateTime>
+          </Articulation>
+        <Articulation name="tenuto">
+          <velocity>100</velocity>
+          <gateTime>100</gateTime>
+          </Articulation>
+        <Articulation name="sforzato">
+          <velocity>120</velocity>
+          <gateTime>100</gateTime>
+          </Articulation>
         <Channel>
+          <program value="27"/>
           </Channel>
         </Instrument>
       </Part>
@@ -202,7 +224,12 @@
         <trackName></trackName>
         <Instrument>
           <longName pos="0">Electric Guitar</longName>
-          <trackName></trackName>
+          <shortName pos="0">El. Guit.</shortName>
+          <trackName>Electric Guitar</trackName>
+          <minPitchP>40</minPitchP>
+          <maxPitchP>86</maxPitchP>
+          <minPitchA>40</minPitchA>
+          <maxPitchA>86</maxPitchA>
           <StringData>
             <frets>21</frets>
             <string>40</string>
@@ -212,7 +239,24 @@
             <string>59</string>
             <string>64</string>
             </StringData>
+          <Articulation>
+            <velocity>100</velocity>
+            <gateTime>100</gateTime>
+            </Articulation>
+          <Articulation name="staccato">
+            <velocity>100</velocity>
+            <gateTime>50</gateTime>
+            </Articulation>
+          <Articulation name="tenuto">
+            <velocity>100</velocity>
+            <gateTime>100</gateTime>
+            </Articulation>
+          <Articulation name="sforzato">
+            <velocity>120</velocity>
+            <gateTime>100</gateTime>
+            </Articulation>
           <Channel>
+            <program value="27"/>
             </Channel>
           </Instrument>
         </Part>
