@@ -110,16 +110,21 @@
           <sigD>4</sigD>
           <showCourtesySig>1</showCourtesySig>
           </TimeSig>
+        <Dynamic>
+          <subtype>mf</subtype>
+          <velocity>80</velocity>
+          <lid>3</lid>
+          </Dynamic>
         <Tempo>
           <tempo>2</tempo>
-          <lid>3</lid>
+          <lid>4</lid>
           <text><sym>noteQuarterUp</sym> = 120</text>
           </Tempo>
         <Chord>
-          <lid>4</lid>
+          <lid>5</lid>
           <durationType>quarter</durationType>
           <Note>
-            <lid>5</lid>
+            <lid>6</lid>
             <pitch>60</pitch>
             <tpc>14</tpc>
             <fret>5</fret>
@@ -127,10 +132,10 @@
             </Note>
           </Chord>
         <Chord>
-          <lid>6</lid>
+          <lid>7</lid>
           <durationType>half</durationType>
           <Note>
-            <lid>7</lid>
+            <lid>8</lid>
             <pitch>52</pitch>
             <tpc>18</tpc>
             <fret>2</fret>
@@ -138,10 +143,10 @@
             </Note>
           </Chord>
         <Chord>
-          <lid>8</lid>
+          <lid>9</lid>
           <durationType>quarter</durationType>
           <Note>
-            <lid>9</lid>
+            <lid>10</lid>
             <pitch>60</pitch>
             <tpc>14</tpc>
             <fret>15</fret>
@@ -155,14 +160,14 @@
         </Measure>
       <Measure number="2">
         <KeySig>
-          <lid>11</lid>
+          <lid>12</lid>
           <accidental>0</accidental>
           </KeySig>
         <Chord>
-          <lid>12</lid>
+          <lid>13</lid>
           <durationType>quarter</durationType>
           <Note>
-            <lid>13</lid>
+            <lid>14</lid>
             <pitch>65</pitch>
             <tpc>13</tpc>
             <fret>6</fret>
@@ -170,10 +175,10 @@
             </Note>
           </Chord>
         <Chord>
-          <lid>14</lid>
+          <lid>15</lid>
           <durationType>half</durationType>
           <Note>
-            <lid>15</lid>
+            <lid>16</lid>
             <pitch>52</pitch>
             <tpc>18</tpc>
             <fret>2</fret>
@@ -181,10 +186,10 @@
             </Note>
           </Chord>
         <Chord>
-          <lid>16</lid>
+          <lid>17</lid>
           <durationType>quarter</durationType>
           <Note>
-            <lid>17</lid>
+            <lid>18</lid>
             <pitch>60</pitch>
             <tpc>14</tpc>
             <fret>15</fret>
@@ -328,16 +333,21 @@
             <sigD>4</sigD>
             <showCourtesySig>1</showCourtesySig>
             </TimeSig>
+          <Dynamic>
+            <subtype>mf</subtype>
+            <velocity>80</velocity>
+            <lid>3</lid>
+            </Dynamic>
           <Tempo>
             <tempo>2</tempo>
-            <lid>3</lid>
+            <lid>4</lid>
             <text><sym>noteQuarterUp</sym> = 120</text>
             </Tempo>
           <Chord>
-            <lid>4</lid>
+            <lid>5</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>5</lid>
+              <lid>6</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -345,10 +355,10 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>6</lid>
+            <lid>7</lid>
             <durationType>half</durationType>
             <Note>
-              <lid>7</lid>
+              <lid>8</lid>
               <pitch>52</pitch>
               <tpc>18</tpc>
               <fret>2</fret>
@@ -356,10 +366,10 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>8</lid>
+            <lid>9</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>9</lid>
+              <lid>10</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -373,14 +383,14 @@
           </Measure>
         <Measure number="2">
           <KeySig>
-            <lid>11</lid>
+            <lid>12</lid>
             <accidental>0</accidental>
             </KeySig>
           <Chord>
-            <lid>12</lid>
+            <lid>13</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>13</lid>
+              <lid>14</lid>
               <pitch>65</pitch>
               <tpc>13</tpc>
               <fret>6</fret>
@@ -388,10 +398,10 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>14</lid>
+            <lid>15</lid>
             <durationType>half</durationType>
             <Note>
-              <lid>15</lid>
+              <lid>16</lid>
               <pitch>52</pitch>
               <tpc>18</tpc>
               <fret>2</fret>
@@ -399,10 +409,10 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>16</lid>
+            <lid>17</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>17</lid>
+              <lid>18</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -426,10 +436,10 @@
             <accidental>0</accidental>
             </KeySig>
           <Chord>
-            <lid>4</lid>
+            <lid>5</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>5</lid>
+              <lid>6</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -437,10 +447,10 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>6</lid>
+            <lid>7</lid>
             <durationType>half</durationType>
             <Note>
-              <lid>7</lid>
+              <lid>8</lid>
               <pitch>52</pitch>
               <tpc>18</tpc>
               <fret>2</fret>
@@ -448,10 +458,10 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>8</lid>
+            <lid>9</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>9</lid>
+              <lid>10</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -465,14 +475,14 @@
           </Measure>
         <Measure number="2">
           <KeySig>
-            <lid>11</lid>
+            <lid>12</lid>
             <accidental>0</accidental>
             </KeySig>
           <Chord>
-            <lid>12</lid>
+            <lid>13</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>13</lid>
+              <lid>14</lid>
               <pitch>65</pitch>
               <tpc>13</tpc>
               <fret>6</fret>
@@ -480,10 +490,10 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>14</lid>
+            <lid>15</lid>
             <durationType>half</durationType>
             <Note>
-              <lid>15</lid>
+              <lid>16</lid>
               <pitch>52</pitch>
               <tpc>18</tpc>
               <fret>2</fret>
@@ -491,10 +501,10 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>16</lid>
+            <lid>17</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>17</lid>
+              <lid>18</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
