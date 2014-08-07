@@ -19,23 +19,6 @@
 #=============================================================================
 
 install(FILES
-      instruments_ca.xml
-      instruments_de.xml
-      instruments_es.xml
-      instruments_fr.xml
-      instruments_gl.xml
-      instruments_it.xml
-      instruments_ja.xml
-      instruments_nb.xml
-      instruments_nl.xml
-      instruments_pt.xml
-      instruments_pt_BR.xml
-      instruments_ru.xml
-      instruments_uk.xml
-      instruments_zh_CN.xml
-      instruments_zh_TW.xml
-      instruments.xml
-      instruments-band.xml
       Chamber\ Orchestra.mscx
       Choir\ SATB.mscx
       Choir\ SATB\ with\ Piano.mscx
