@@ -25,7 +25,15 @@ class Startcenter : public QDialog, public Ui::Startcenter
       {
       Q_OBJECT
 
+      bool webPageInitialized { false };
+      bool recentPageInitialized { false };
       virtual void closeEvent(QCloseEvent*);
+
+   private slots:
+      void recentScoresToggled(bool);
+      void templatesToggled(bool);
+      void demosToggled(bool);
+      void connectWebToggled(bool);
 
    signals:
       void closed(bool);
