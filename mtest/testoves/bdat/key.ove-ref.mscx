@@ -91,6 +91,7 @@
           <showCourtesySig>1</showCourtesySig>
           </TimeSig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -110,6 +111,7 @@
           <accidental>2</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -129,6 +131,7 @@
           <accidental>3</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -148,6 +151,7 @@
           <accidental>4</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -167,6 +171,7 @@
           <accidental>5</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -186,6 +191,7 @@
           <accidental>6</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -205,6 +211,7 @@
           <accidental>7</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>down</StemDirection>
           <Note>
@@ -224,6 +231,7 @@
           <accidental>0</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>down</StemDirection>
           <Note>
@@ -243,6 +251,7 @@
           <accidental>-1</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>down</StemDirection>
           <Note>
@@ -262,6 +271,7 @@
           <accidental>-2</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -281,6 +291,7 @@
           <accidental>-3</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -300,6 +311,7 @@
           <accidental>-4</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -319,6 +331,7 @@
           <accidental>-5</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -338,6 +351,7 @@
           <accidental>-6</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
@@ -357,6 +371,7 @@
           <accidental>-7</accidental>
           </KeySig>
         <Chord>
+          <BeamMode>no</BeamMode>
           <durationType>quarter</durationType>
           <StemDirection>up</StemDirection>
           <Note>
