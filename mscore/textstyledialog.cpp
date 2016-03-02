@@ -19,7 +19,7 @@
 //=============================================================================
 
 #include "libmscore/style.h"
-#include "textstyle.h"
+#include "textstyledialog.h"
 #include "globals.h"
 #include "libmscore/score.h"
 #include "scoreview.h"
@@ -134,7 +134,7 @@ void TextStyleDialog::buttonClicked(QAbstractButton* b)
             case QDialogButtonBox::Cancel:
                   if (cs->undo()->current()) {
                         cs->undo()->current()->unwind();
-                        cs->setLayoutAll(true);
+                        cs->setLayoutAll();
                         }
                   done(0);
                   break;
