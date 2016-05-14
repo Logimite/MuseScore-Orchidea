@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<museScore version="2.07">
+<museScore version="2.06">
   <programVersion>2.3.0</programVersion>
   <programRevision>3543170</programRevision>
   <Score>
@@ -29388,7 +29388,7 @@ Canone alla Quarta</text>
         <Tempo>
           <tempo>1.4</tempo>
           <followText>1</followText>
-          <pos x="-2.07791" y="-5.57832"/>
+          <pos x="-2.06791" y="-5.57832"/>
           <visible>0</visible>
           <xoffset>0</xoffset>
           <yoffset>-4</yoffset>
