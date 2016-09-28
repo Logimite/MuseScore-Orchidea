@@ -232,7 +232,7 @@
           <Note>
             <Accidental>
               <role>1</role>
-              <subtype>noSym</subtype>
+              <subtype>accidentalNatural</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -243,7 +243,7 @@
           <Note>
             <Accidental>
               <role>1</role>
-              <subtype>noSym</subtype>
+              <subtype>accidentalNatural</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -327,7 +327,7 @@
           <Note>
             <Accidental>
               <role>1</role>
-              <subtype>noSym</subtype>
+              <subtype>accidentalNatural</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -362,7 +362,7 @@
           <Note>
             <Accidental>
               <role>1</role>
-              <subtype>noSym</subtype>
+              <subtype>accidentalNatural</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -395,7 +395,7 @@
           <Note>
             <Accidental>
               <role>1</role>
-              <subtype>noSym</subtype>
+              <subtype>accidentalNatural</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -497,7 +497,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalBakiyeFlat</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -509,7 +509,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalBuyukMucennebFlat</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -521,7 +521,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalThreeQuarterTonesFlatZimmermann</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -535,7 +535,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalQuarterToneFlatStein</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -571,7 +571,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalQuarterToneSharpStein</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -588,7 +588,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalBuyukMucennebSharp</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -600,7 +600,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalKucukMucennebSharp</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -612,7 +612,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalThreeQuarterTonesSharpStein</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -624,7 +624,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalThreeQuarterTonesSharpArrowUp</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -638,7 +638,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalQuarterToneSharpArrowDown</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -662,7 +662,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalQuarterToneFlatArrowUp</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -674,7 +674,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalThreeQuarterTonesFlatArrowDown</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -700,7 +700,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalQuarterToneSharpNaturalArrowUp</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -712,7 +712,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalQuarterToneFlatNaturalArrowDown</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -738,7 +738,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalSori</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
@@ -750,7 +750,7 @@
             <Accidental>
               <bracket>1</bracket>
               <role>1</role>
-              <subtype>accidentalNatural</subtype>
+              <subtype>accidentalKoron</subtype>
               </Accidental>
             <pitch>72</pitch>
             <tpc>14</tpc>
