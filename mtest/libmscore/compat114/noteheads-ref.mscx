@@ -168,7 +168,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>1</head>
+            <head>cross</head>
             </Note>
           </Chord>
         <Chord>
@@ -176,7 +176,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>2</head>
+            <head>diamond</head>
             </Note>
           </Chord>
         <Chord>
@@ -184,7 +184,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>3</head>
+            <head>triangle</head>
             </Note>
           </Chord>
         </Measure>
@@ -194,7 +194,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>4</head>
+            <head>mi</head>
             </Note>
           </Chord>
         <Chord>
@@ -202,7 +202,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>5</head>
+            <head>slash</head>
             </Note>
           </Chord>
         <Chord>
@@ -210,7 +210,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>6</head>
+            <head>xcircle</head>
             </Note>
           </Chord>
         <Chord>
@@ -218,7 +218,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>7</head>
+            <head>do</head>
             </Note>
           </Chord>
         </Measure>
@@ -228,7 +228,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>8</head>
+            <head>re</head>
             </Note>
           </Chord>
         <Chord>
@@ -236,7 +236,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>9</head>
+            <head>fa</head>
             </Note>
           </Chord>
         <Chord>
@@ -244,7 +244,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>10</head>
+            <head>la</head>
             </Note>
           </Chord>
         <Chord>
@@ -252,7 +252,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>11</head>
+            <head>ti</head>
             </Note>
           </Chord>
         </Measure>
@@ -265,7 +265,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>12</head>
+            <head>sol</head>
             </Note>
           </Chord>
         <Chord>
@@ -273,7 +273,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>13</head>
+            <head>altbrevis</head>
             </Note>
           </Chord>
         <Rest>
@@ -286,7 +286,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>0</headType>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -294,8 +294,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>1</head>
-            <headType>0</headType>
+            <head>cross</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -303,8 +303,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>2</head>
-            <headType>0</headType>
+            <head>diamond</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -312,8 +312,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>3</head>
-            <headType>0</headType>
+            <head>triangle</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         </Measure>
@@ -323,8 +323,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>4</head>
-            <headType>0</headType>
+            <head>mi</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -332,8 +332,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>5</head>
-            <headType>0</headType>
+            <head>slash</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -341,8 +341,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>6</head>
-            <headType>0</headType>
+            <head>xcircle</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -350,8 +350,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>7</head>
-            <headType>0</headType>
+            <head>do</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         </Measure>
@@ -361,8 +361,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>8</head>
-            <headType>0</headType>
+            <head>re</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -370,8 +370,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>9</head>
-            <headType>0</headType>
+            <head>fa</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -379,8 +379,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>10</head>
-            <headType>0</headType>
+            <head>la</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -388,8 +388,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>11</head>
-            <headType>0</headType>
+            <head>ti</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         </Measure>
@@ -402,8 +402,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>12</head>
-            <headType>0</headType>
+            <head>sol</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Chord>
@@ -411,8 +411,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>13</head>
-            <headType>0</headType>
+            <head>altbrevis</head>
+            <headType>whole</headType>
             </Note>
           </Chord>
         <Rest>
@@ -425,7 +425,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>1</headType>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -433,8 +433,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>1</head>
-            <headType>1</headType>
+            <head>cross</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -442,8 +442,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>2</head>
-            <headType>1</headType>
+            <head>diamond</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -451,8 +451,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>3</head>
-            <headType>1</headType>
+            <head>triangle</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         </Measure>
@@ -462,8 +462,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>4</head>
-            <headType>1</headType>
+            <head>mi</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -471,8 +471,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>5</head>
-            <headType>1</headType>
+            <head>slash</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -480,8 +480,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>6</head>
-            <headType>1</headType>
+            <head>xcircle</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -489,8 +489,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>7</head>
-            <headType>1</headType>
+            <head>do</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         </Measure>
@@ -500,8 +500,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>8</head>
-            <headType>1</headType>
+            <head>re</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -509,8 +509,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>9</head>
-            <headType>1</headType>
+            <head>fa</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -518,8 +518,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>10</head>
-            <headType>1</headType>
+            <head>la</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -527,8 +527,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>11</head>
-            <headType>1</headType>
+            <head>ti</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         </Measure>
@@ -541,8 +541,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>12</head>
-            <headType>1</headType>
+            <head>sol</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Chord>
@@ -550,8 +550,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>13</head>
-            <headType>1</headType>
+            <head>altbrevis</head>
+            <headType>half</headType>
             </Note>
           </Chord>
         <Rest>
@@ -564,7 +564,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>3</headType>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -572,8 +572,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>1</head>
-            <headType>3</headType>
+            <head>cross</head>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -581,8 +581,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>2</head>
-            <headType>3</headType>
+            <head>diamond</head>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -590,8 +590,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>3</head>
-            <headType>3</headType>
+            <head>triangle</head>
+            <headType>breve</headType>
             </Note>
           </Chord>
         </Measure>
@@ -601,7 +601,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>3</headType>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -609,8 +609,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>5</head>
-            <headType>3</headType>
+            <head>slash</head>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -618,8 +618,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>6</head>
-            <headType>3</headType>
+            <head>xcircle</head>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -627,7 +627,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>3</headType>
+            <headType>breve</headType>
             </Note>
           </Chord>
         </Measure>
@@ -637,7 +637,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>3</headType>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -645,7 +645,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>3</headType>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -653,7 +653,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>3</headType>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -661,7 +661,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>3</headType>
+            <headType>breve</headType>
             </Note>
           </Chord>
         </Measure>
@@ -671,7 +671,7 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <headType>3</headType>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Chord>
@@ -679,8 +679,8 @@
           <Note>
             <pitch>72</pitch>
             <tpc>14</tpc>
-            <head>13</head>
-            <headType>3</headType>
+            <head>altbrevis</head>
+            <headType>breve</headType>
             </Note>
           </Chord>
         <Rest>
