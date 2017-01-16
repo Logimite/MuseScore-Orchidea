@@ -14,8 +14,8 @@
 #define __INSPECTOR_FINGERING_H__
 
 #include "inspector.h"
+#include "ui_inspector_text.h"
 #include "ui_inspector_fingering.h"
-#include "libmscore/property.h"
 
 namespace Ms {
 
@@ -26,6 +26,7 @@ namespace Ms {
 class InspectorFingering : public InspectorElementBase {
       Q_OBJECT
 
+      Ui::InspectorText t;
       Ui::InspectorFingering f;
 
    public:
