@@ -29,7 +29,6 @@ namespace Ms {
 class InspectorVolta : public InspectorElementBase {
       Q_OBJECT
 
-      Ui::InspectorElement e;
       Ui::InspectorLine l;
       Ui::InspectorTextLine tl;
       Ui::InspectorVolta v;
