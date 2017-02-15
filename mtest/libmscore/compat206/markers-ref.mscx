@@ -8,10 +8,10 @@
       <lyricsMinBottomDistance>4</lyricsMinBottomDistance>
       <clefLeftMargin>0.64</clefLeftMargin>
       <clefKeyRightMargin>1.75</clefKeyRightMargin>
-      <lastSystemFillLimit>0</lastSystemFillLimit>
       <pedalPosBelow>0</pedalPosBelow>
       <trillPosAbove>0</trillPosAbove>
       <minMMRestWidth>0</minMMRestWidth>
+      <dynamicsFontItalic>0</dynamicsFontItalic>
       <Spatium>1.76389</Spatium>
       </Style>
     <showInvisible>1</showInvisible>
@@ -134,6 +134,7 @@
         </Measure>
       <Measure number="5">
         <Marker>
+          <style>Repeat Text Right</style>
           <text>Fine</text>
           <label>fine</label>
           </Marker>
@@ -144,6 +145,7 @@
         </Measure>
       <Measure number="6">
         <Marker>
+          <style>Repeat Text Right</style>
           <text>To Coda</text>
           <label>coda</label>
           </Marker>
@@ -154,6 +156,7 @@
         </Measure>
       <Measure number="7">
         <Jump>
+          <style>Repeat Text Right</style>
           <text>D.C.</text>
           <jumpTo>start</jumpTo>
           <playUntil>end</playUntil>
@@ -169,6 +172,7 @@
           <subtype>line</subtype>
           </LayoutBreak>
         <Jump>
+          <style>Repeat Text Right</style>
           <text>D.C. al Fine</text>
           <jumpTo>start</jumpTo>
           <playUntil>fine</playUntil>
@@ -181,6 +185,7 @@
         </Measure>
       <Measure number="9">
         <Jump>
+          <style>Repeat Text Right</style>
           <text>D.C. al Coda</text>
           <jumpTo>start</jumpTo>
           <playUntil>coda</playUntil>
@@ -193,6 +198,7 @@
         </Measure>
       <Measure number="10">
         <Jump>
+          <style>Repeat Text Right</style>
           <text>D.S. al Coda</text>
           <jumpTo>segno</jumpTo>
           <playUntil>coda</playUntil>
@@ -205,6 +211,7 @@
         </Measure>
       <Measure number="11">
         <Jump>
+          <style>Repeat Text Right</style>
           <text>D.S. al Fine</text>
           <jumpTo>segno</jumpTo>
           <playUntil>fine</playUntil>
@@ -220,6 +227,7 @@
           <subtype>line</subtype>
           </LayoutBreak>
         <Jump>
+          <style>Repeat Text Right</style>
           <text>D.S.</text>
           <jumpTo>segno</jumpTo>
           <playUntil>end</playUntil>
