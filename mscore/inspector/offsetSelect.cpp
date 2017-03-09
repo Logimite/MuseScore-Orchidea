@@ -60,7 +60,6 @@ void OffsetSelect::showRaster(bool v)
 
 void OffsetSelect::_offsetChanged()
       {
-      printf("offset changed %f %f\n", xVal->value(), yVal->value());
       emit offsetChanged(QPointF(xVal->value(), yVal->value()));
       }
 
