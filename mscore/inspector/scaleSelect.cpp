@@ -26,16 +26,43 @@ ScaleSelect::ScaleSelect(QWidget* parent)
       {
       setupUi(this);
 
-      connect(xVal, SIGNAL(valueChanged(double)), SLOT(_scaleChanged()));
-      connect(yVal, SIGNAL(valueChanged(double)), SLOT(_scaleChanged()));
+      _lock = false;
+      connect(xVal, SIGNAL(valueChanged(double)), SLOT(xScaleChanged()));
+      connect(yVal, SIGNAL(valueChanged(double)), SLOT(yScaleChanged()));
+      }
+
+//---------------------------------------------------------
+//   setLock
+//---------------------------------------------------------
+
+void ScaleSelect::setLock(bool val)
+      {
+      if (_lock != val) {
+            _lock = val;
+            }
       }
 
 //---------------------------------------------------------
 //   _scaleChanged
 //---------------------------------------------------------
 
-void ScaleSelect::_scaleChanged()
+void ScaleSelect::xScaleChanged()
       {
+      if (_lock) {
+            blockScale(true);
+            yVal->setValue(xVal->value());
+            blockScale(false);
+            }
+      emit scaleChanged(QSizeF(xVal->value(), yVal->value()));
+      }
+
+void ScaleSelect::yScaleChanged()
+      {
+      if (_lock) {
+            blockScale(true);
+            xVal->setValue(yVal->value());
+            blockScale(false);
+            }
       emit scaleChanged(QSizeF(xVal->value(), yVal->value()));
       }
 
@@ -49,7 +76,7 @@ QSizeF ScaleSelect::scale() const
       }
 
 //---------------------------------------------------------
-//   blockOffset
+//   blockScale
 //---------------------------------------------------------
 
 void ScaleSelect::blockScale(bool val)

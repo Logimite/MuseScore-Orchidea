@@ -29,15 +29,13 @@ class InspectorImage : public InspectorElementBase {
 
       Ui::InspectorImage b;
 
-      void updateScaleFromSize(const QSizeF&);
-      void updateSizeFromScale(const QSizeF&);
+      virtual void postInit();
 
    protected slots:
       virtual void valueChanged(int idx) override;
 
    public:
       InspectorImage(QWidget* parent);
-      virtual void setElement(Element*);
       };
 
 
