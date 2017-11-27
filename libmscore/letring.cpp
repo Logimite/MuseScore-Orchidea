@@ -52,7 +52,6 @@ void LetRingSegment::layout()
             }
       }
 
-
 //---------------------------------------------------------
 //   LetRing
 //---------------------------------------------------------
@@ -67,9 +66,11 @@ LetRing::LetRing(Score* s)
       resetProperty(P_ID::END_TEXT_ALIGN);
       resetProperty(P_ID::BEGIN_HOOK_HEIGHT);
       resetProperty(P_ID::END_HOOK_HEIGHT);
-      setBeginText("let ring");
-      setEndHookType(HookType::HOOK_90);
-      setLineStyle(Qt::DashLine);
+      resetProperty(P_ID::END_HOOK_TYPE);
+      resetProperty(P_ID::BEGIN_TEXT);
+      resetProperty(P_ID::BEGIN_FONT_ITALIC);
+      resetProperty(P_ID::LINE_STYLE);
+      resetProperty(P_ID::BEGIN_TEXT_ALIGN);
       }
 
 //---------------------------------------------------------
@@ -112,25 +113,34 @@ QVariant LetRing::propertyDefault(P_ID propertyId) const
       {
       switch (propertyId) {
             case P_ID::LINE_WIDTH:
-                  return score()->styleV(StyleIdx::pedalLineWidth);
+                  return score()->styleV(StyleIdx::letRingLineWidth);
 
             case P_ID::ALIGN:
                   return QVariant::fromValue(Align::LEFT | Align::BASELINE);
 
             case P_ID::LINE_STYLE:
-                  return score()->styleV(StyleIdx::pedalLineStyle);
+                  return score()->styleV(StyleIdx::letRingLineStyle);
 
             case P_ID::BEGIN_TEXT_OFFSET:
-                  return score()->styleV(StyleIdx::pedalBeginTextOffset).toPointF();
+                  return score()->styleV(StyleIdx::letRingBeginTextOffset).toPointF();
 
             case P_ID::BEGIN_TEXT_ALIGN:
             case P_ID::CONTINUE_TEXT_ALIGN:
             case P_ID::END_TEXT_ALIGN:
-                  return score()->styleV(StyleIdx::pedalTextAlign);
+                  return score()->styleV(StyleIdx::letRingTextAlign);
 
             case P_ID::BEGIN_HOOK_HEIGHT:
             case P_ID::END_HOOK_HEIGHT:
-                  return score()->styleV(StyleIdx::pedalHookHeight);
+                  return score()->styleV(StyleIdx::letRingHookHeight);
+
+            case P_ID::BEGIN_FONT_ITALIC:
+                  return score()->styleV(StyleIdx::letRingFontItalic);
+
+            case P_ID::BEGIN_TEXT:
+                  return score()->styleV(StyleIdx::letRingText);
+
+            case P_ID::END_HOOK_TYPE:
+                  return int(HookType::HOOK_90T);
 
             default:
                   return TextLineBase::propertyDefault(propertyId);
@@ -145,24 +155,26 @@ StyleIdx LetRing::getPropertyStyle(P_ID id) const
       {
       switch (id) {
             case P_ID::PLACEMENT:
-                  return StyleIdx::pedalPlacement;
+                  return StyleIdx::letRingPlacement;
             case P_ID::BEGIN_FONT_FACE:
-                  return StyleIdx::pedalFontFace;
+                  return StyleIdx::letRingFontFace;
             case P_ID::BEGIN_FONT_SIZE:
-                  return StyleIdx::pedalFontSize;
+                  return StyleIdx::letRingFontSize;
             case P_ID::BEGIN_FONT_BOLD:
-                  return StyleIdx::pedalFontBold;
+                  return StyleIdx::letRingFontBold;
             case P_ID::BEGIN_FONT_ITALIC:
-                  return StyleIdx::pedalFontItalic;
+                  return StyleIdx::letRingFontItalic;
             case P_ID::BEGIN_FONT_UNDERLINE:
-                  return StyleIdx::pedalFontUnderline;
+                  return StyleIdx::letRingFontUnderline;
             case P_ID::BEGIN_TEXT_ALIGN:
             case P_ID::CONTINUE_TEXT_ALIGN:
             case P_ID::END_TEXT_ALIGN:
-                  return StyleIdx::pedalTextAlign;
+                  return StyleIdx::letRingTextAlign;
             case P_ID::BEGIN_HOOK_HEIGHT:
             case P_ID::END_HOOK_HEIGHT:
-                  return StyleIdx::pedalHookHeight;
+                  return StyleIdx::letRingHookHeight;
+            case P_ID::BEGIN_TEXT:
+                  return StyleIdx::letRingText;
             default:
                   break;
             }

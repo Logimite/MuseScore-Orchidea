@@ -24,10 +24,6 @@ class Pedal;
 //---------------------------------------------------------
 
 class PedalSegment : public TextLineBaseSegment {
-      Q_GADGET
-
-   protected:
-
    public:
       PedalSegment(Score* s) : TextLineBaseSegment(s) {}
       virtual ElementType type() const override       { return ElementType::PEDAL_SEGMENT; }
@@ -43,8 +39,6 @@ class PedalSegment : public TextLineBaseSegment {
 //---------------------------------------------------------
 
 class Pedal : public TextLineBase {
-      Q_GADGET
-
    protected:
       QPointF linePos(Grip, System**) const override;
 
