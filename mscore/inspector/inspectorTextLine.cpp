@@ -10,6 +10,7 @@
 //  the file LICENSE.GPL
 //=============================================================================
 
+#include "inspector.h"
 #include "inspectorTextLine.h"
 #include "musescore.h"
 #include "libmscore/score.h"
@@ -32,6 +33,7 @@ InspectorTextLine::InspectorTextLine(QWidget* parent)
             { ttl.title, ttl.panel },
             };
 
+      populatePlacement(ttl.placement);
       mapSignals(il, ppList);
       }
 }
