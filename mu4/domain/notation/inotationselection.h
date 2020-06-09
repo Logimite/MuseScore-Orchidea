@@ -20,7 +20,7 @@
 #define MU_DOMAIN_INOTATIONSELECTION_H
 
 #include <QRectF>
-#include "async/notify.h"
+#include "async/notification.h"
 
 namespace mu {
 namespace domain {
