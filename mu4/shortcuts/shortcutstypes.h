@@ -20,14 +20,21 @@
 #define MU_SHORTCUTS_SHORTCUTSTYPES_H
 
 #include <string>
-#include "actions/action.h"
+#include <QKeySequence>
 
 namespace mu {
 namespace shortcuts {
 struct Shortcut
 {
+    std::string action;
     std::string sequence;
-    actions::ActionName action;
+    QKeySequence::StandardKey standartKey;
+};
+
+enum class ShortcutContext {
+    Undefined = 0,
+    NotationView,
+    Playing
 };
 }
 }
