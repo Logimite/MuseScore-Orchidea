@@ -34,7 +34,6 @@ public:
     virtual ~IShortcutsController() = default;
 
     virtual void activate(const std::string& sequence) = 0;
-    virtual void setActiveContext(const ShortcutContext& ctx) = 0;
 };
 }
 }
