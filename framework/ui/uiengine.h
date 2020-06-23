@@ -25,6 +25,7 @@
 
 #include "interfaces/iuiengine.h"
 #include "qmltheme.h"
+#include "qmltranslation.h"
 
 class QQmlEngine;
 
@@ -61,8 +62,9 @@ private:
     QQmlEngine* engine();
     void setup(QQmlEngine* e);
 
-    QQmlEngine* _engine = nullptr;
-    QmlTheme* _theme = nullptr;
+    QQmlEngine* m_engine = nullptr;
+    QmlTheme* m_theme = nullptr;
+    QmlTranslation* m_translation = nullptr;
 };
 }
 }
