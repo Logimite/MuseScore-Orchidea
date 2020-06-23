@@ -21,6 +21,7 @@
 
 #include <string>
 
+#include "ret.h"
 #include "io/filepath.h"
 
 namespace Ms {
@@ -35,7 +36,7 @@ class INotationReader
 public:
     virtual ~INotationReader() = default;
 
-    virtual bool read(Ms::MasterScore* score, const io::path& path) = 0;
+    virtual Ret read(Ms::MasterScore* score, const io::path& path) = 0;
 };
 }
 }
