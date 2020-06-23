@@ -21,7 +21,7 @@
 #include <QQmlEngine>
 
 #include "modularity/ioc.h"
-#include "internal/scoresmodel.h"
+#include "view/scoresmodel.h"
 #include "internal/openscorecontroller.h"
 
 using namespace mu::scores;
