@@ -20,6 +20,11 @@
 
 using namespace mu::framework;
 
+void Launcher::open(const std::string& uri)
+{
+    qmlprovider()->open(UriQuery(uri));
+}
+
 void Launcher::open(const UriQuery& uri)
 {
     qmlprovider()->open(uri);
