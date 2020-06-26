@@ -18,19 +18,20 @@
 //=============================================================================
 #include "launcher.h"
 
+using namespace mu;
 using namespace mu::framework;
 
-void Launcher::open(const std::string& uri)
+RetVal<Val> Launcher::open(const std::string& uri)
 {
-    qmlprovider()->open(UriQuery(uri));
+    return qmlprovider()->open(UriQuery(uri));
 }
 
-void Launcher::open(const UriQuery& uri)
+RetVal<Val> Launcher::open(const UriQuery& uri)
 {
-    qmlprovider()->open(uri);
+    return qmlprovider()->open(uri);
 }
 
-mu::Uri Launcher::currentUri() const
+ValCh<Uri> Launcher::currentUri() const
 {
     return qmlprovider()->currentUri();
 }
