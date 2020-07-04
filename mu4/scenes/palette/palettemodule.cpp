@@ -19,11 +19,11 @@
 #include "palettemodule.h"
 
 #include <QQmlEngine>
+
+#include "config.h"
 #include "modularity/ioc.h"
 
-//#include "view/paletterootmodel.h"
-
-//#include "internal/palette/paletteworkspace.h"
+#include "internal/mu4paletteadapter.h"
 
 using namespace mu::scene::palette;
 
@@ -39,7 +39,9 @@ std::string PaletteModule::moduleName() const
 
 void PaletteModule::registerExports()
 {
-    //framework::ioc()->registerExport<ISceneNotationConfiguration>(moduleName(), m_configuration);
+#ifdef BUILD_UI_MU4
+    framework::ioc()->registerExport<IPaletteAdapter>(moduleName(), new MU4PaletteAdapter());
+#endif
 }
 
 void PaletteModule::resolveImports()
@@ -53,9 +55,6 @@ void PaletteModule::registerResources()
 
 void PaletteModule::registerUiTypes()
 {
-//    qmlRegisterType<PaletteRootModel>("MuseScore.Palette", 1, 0, "PaletteRootModel");
-
-//    qmlRegisterType<PaletteWorkspace>("MuseScore.Palette", 1, 0, "PaletteWorkspace");
 }
 
 void PaletteModule::onInit()
