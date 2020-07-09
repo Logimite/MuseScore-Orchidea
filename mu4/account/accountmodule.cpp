@@ -22,6 +22,7 @@
 
 #include "controllers/accountcontroller.h"
 #include "models/accountmodel.h"
+#include "internal/mu4loginmanageradapter.h"
 
 using namespace mu::account;
 
@@ -33,6 +34,10 @@ std::string AccountModule::moduleName() const
 void AccountModule::registerExports()
 {
     framework::ioc()->registerExport<IAccountController>(moduleName(), new AccountController());
+
+#ifdef BUILD_UI_MU4
+    framework::ioc()->registerExport<IPaletteAdapter>(moduleName(), new MU4LoginManagerAdapter());
+#endif
 }
 
 static void account_init_qrc()
