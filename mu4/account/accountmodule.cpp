@@ -21,7 +21,7 @@
 #include "modularity/ioc.h"
 
 #include "controllers/accountcontroller.h"
-#include "models/accountmodel.h"
+#include "view/accountmodel.h"
 #include "internal/mu4loginmanageradapter.h"
 
 using namespace mu::account;
