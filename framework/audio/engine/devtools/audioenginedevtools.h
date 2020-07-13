@@ -24,6 +24,7 @@
 #include "modularity/ioc.h"
 #include "audio/engine/iaudioengine.h"
 #include "sinestream.h"
+#include "midistream.h"
 
 namespace mu {
 namespace audio {
@@ -39,10 +40,19 @@ public:
     Q_INVOKABLE void playSine();
     Q_INVOKABLE void stopSine();
 
+    Q_INVOKABLE void playMidi();
+    Q_INVOKABLE void stopMidi();
+
 private:
+
+    std::shared_ptr<midi::MidiData> makeArpeggio() const;
 
     SineStream m_sineStream;
     IAudioEngine::handle m_sineHandle = 0;
+
+    std::shared_ptr<midi::MidiData> m_midiData;
+    MidiStream m_midiStream;
+    IAudioEngine::handle m_midiHandel = 0;
 };
 }
 }
