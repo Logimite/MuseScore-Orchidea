@@ -31,8 +31,8 @@ public:
     LinuxAudioDriver();
 
     std::string name() const override;
-    DeviceID open(const Spec& spec, Spec* activeSpec) override;
-    void close(DeviceID devId) override;
+    bool open(const Spec& spec, Spec* activeSpec) override;
+    void close() override;
     bool isOpened() const override;
 };
 }
