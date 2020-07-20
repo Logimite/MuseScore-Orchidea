@@ -37,7 +37,8 @@ class MidiSource : public IAudioSource
     INJECT(audio_engine, midi::ISequencer, sequencer)
 
 public:
-    MidiSource();
+
+    MidiSource(const std::string& name = std::string());
 
     void setSampleRate(float samplerate) override;
     SoLoud::AudioSource* source() override;
@@ -57,6 +58,7 @@ private:
 
     struct SL;
     struct SLInstance;
+    std::string m_name;
     std::shared_ptr<SL> m_sl;
     std::shared_ptr<midi::ISequencer> m_seq;
 };
