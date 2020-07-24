@@ -19,23 +19,29 @@
 #ifndef MU_FRAMEWORK_INETWORKMANAGER_H
 #define MU_FRAMEWORK_INETWORKMANAGER_H
 
-#include <QString>
-#include <QDir>
+#include <QUrl>
+#include <QIODevice>
 
 #include "modularity/imoduleexport.h"
-#include "retval.h"
+#include "ret.h"
+#include "async/channel.h"
+#include "networktypes.h"
 
 namespace mu {
 namespace framework {
-class INetworkManager : MODULE_EXPORT_INTERFACE
+class INetworkManager
 {
-    INTERFACE_ID(IFsOperations)
-
 public:
     virtual ~INetworkManager() = default;
 
+    virtual Ret get(const QUrl& url, QIODevice* incommingData) = 0;
 
+    virtual async::Channel<Progress> downloadProgressChannel() const = 0;
+
+    virtual void abort() = 0;
 };
+
+typedef QSharedPointer<INetworkManager> INetworkManagerPtr;
 }
 }
 
