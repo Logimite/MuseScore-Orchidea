@@ -22,23 +22,23 @@
 #include <QObject>
 
 #include "qmltheme.h"
-#include "qmllauncher.h"
+#include "qmlinteractive.h"
 
 namespace mu {
 namespace framework {
 class QmlApi : public QObject
 {
     Q_OBJECT
-    Q_PROPERTY(QmlLauncher * launcher READ launcher CONSTANT)
+
+    Q_PROPERTY(QmlInteractive* interactive READ interactive CONSTANT)
 
 public:
     explicit QmlApi(QObject* parent = nullptr);
 
-    QmlLauncher* launcher() const;
+    QmlInteractive* interactive() const;
 
 private:
-
-    QmlLauncher* m_launcher = nullptr;
+    QmlInteractive* m_interactive = nullptr;
 };
 }
 }
