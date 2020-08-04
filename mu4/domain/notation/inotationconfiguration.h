@@ -35,6 +35,10 @@ public:
     virtual ~INotationConfiguration() = default;
 
     virtual QColor anchorLineColor() const = 0;
+
+    virtual QString templatesPath() const = 0;
+    virtual QString userTemplatesPath() const = 0;
+    virtual QStringList extensionsTemplatesPaths() const = 0;
 };
 
 }
