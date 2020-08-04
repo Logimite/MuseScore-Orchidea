@@ -40,8 +40,10 @@ class FluidLiteSynth : public ISynthesizer
 public:
     FluidLiteSynth();
 
+    std::string name() const override;
+
     Ret init(float samplerate) override;
-    Ret loadSF(const io::path& filePath) override;
+    Ret addSoundFont(const io::path& filePath) override;
     Ret setupChannels(const Programs& programs) override;
 
     bool handleEvent(const Event& e) override;
@@ -54,7 +56,7 @@ public:
     bool channelBalance(channel_t chan, float val) override; // -1. - 1.
     bool channelPitch(channel_t chan, int16_t pitch) override; // -12 - 12
 
-    void writeBuf(float* stream, unsigned int len) override;
+    void writeBuf(float* stream, unsigned int samples) override;
 
 private:
 

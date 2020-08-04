@@ -20,6 +20,7 @@
 
 #include "modularity/ioc.h"
 #include "internal/fluidlitesynth.h"
+#include "internal/zerberussynth.h"
 #include "internal/sequencer.h"
 
 #include "internal/synthesizersetup.h"
@@ -35,7 +36,8 @@ std::string MidiModule::moduleName() const
 
 void MidiModule::registerExports()
 {
-    framework::ioc()->registerExport<ISynthesizer>(moduleName(), new FluidLiteSynth());
+    // framework::ioc()->registerExport<ISynthesizer>(moduleName(), new FluidLiteSynth());
+    framework::ioc()->registerExport<ISynthesizer>(moduleName(), new ZerberusSynth());
     framework::ioc()->registerExport<ISequencer>(moduleName(), new Sequencer());
 }
 
