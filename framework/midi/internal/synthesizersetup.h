@@ -23,13 +23,13 @@
 #include "iglobalconfiguration.h"
 #include "audio/iaudioengine.h"
 #include "async/asyncable.h"
-#include "../isynthesizer.h"
+#include "../isynthesizersregister.h"
 
 namespace mu {
 namespace midi {
 class SynthesizerSetup : public async::Asyncable
 {
-    INJECT(midi, ISynthesizer, synth)
+    INJECT(midi, ISynthesizersRegister, synthesizersRegister)
     INJECT(midi, audio::IAudioEngine, audioEngine)
     INJECT(midi, framework::IGlobalConfiguration, globalConfiguration)
 
