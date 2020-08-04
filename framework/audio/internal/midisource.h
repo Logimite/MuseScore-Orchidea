@@ -43,7 +43,6 @@ public:
     void setSampleRate(float samplerate) override;
     SoLoud::AudioSource* source() override;
 
-    void init(float samplerate);
     void loadMIDI(const std::shared_ptr<midi::MidiStream>& stream);
 
     void fillPlayContext(Context* ctx);
