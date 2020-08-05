@@ -20,15 +20,10 @@
 #define MU_DOMAIN_MASTERNOTATION_H
 
 #include "../imasternotation.h"
-#include "async/asyncable.h"
-
 #include "modularity/ioc.h"
 #include "../inotationreadersregister.h"
+#include "notation.h"
 #include "retval.h"
-
-#include "igetscore.h"
-#include "notationinteraction.h"
-#include "notationplayback.h"
 
 namespace Ms {
 class MScore;
@@ -38,19 +33,12 @@ class MasterScore;
 namespace mu {
 namespace domain {
 namespace notation {
-class MasterNotation : public IMasterNotation, public IGetScore, public async::Asyncable
+class MasterNotation : public IMasterNotation, public Notation
 {
     INJECT(notation, INotationReadersRegister, readers)
 
 public:
-    MasterNotation();
-    ~MasterNotation() override;
-
-    //! NOTE Needed at the moment to initialize libmscore
-    static void init();
-
     Ret load(const io::path& path) override;
-    Ret load(const io::path& path, const std::shared_ptr<INotationReader>& reader) override;
     io::path path() const override;
 
     Ret createNew(const ScoreCreateOptions& scoreOptions) override;
@@ -58,44 +46,22 @@ public:
     void setViewSize(const QSizeF& vs) override;
     void paint(QPainter* p, const QRect& r) override;
 
-    // Input (mouse)
     INotationInteraction* interaction() const override;
-
     INotationUndoStack* undoStack() const override;
-
     INotationStyle* style() const override;
-
-    // midi
     INotationPlayback* playback() const override;
-
-    // notify
-    async::Notification notationChanged() const override;
-
-    // accessibility
     INotationAccessibility* accessibility() const override;
 
+    async::Notification notationChanged() const override;
+
 private:
-    friend class NotationInteraction;
+    Ms::MasterScore* masterScore() const;
 
-    Ret doLoadScore(Ms::MasterScore* masterScore, const io::path& path,const std::shared_ptr<INotationReader>& reader) const;
-    Ms::MasterScore* masterScore() const override;
-    QSizeF viewSize() const;
+    Ret load(const io::path& path, const INotationReaderPtr& reader);
 
-    void notifyAboutNotationChanged();
+    Ret doLoadScore(Ms::MasterScore* score, const io::path& path, const INotationReaderPtr& reader) const;
 
     mu::RetVal<Ms::MasterScore*> newScore(const ScoreCreateOptions& scoreInfo);
-
-    void setScore(Ms::MasterScore* score);
-
-    QSizeF m_viewSize;
-    Ms::MScore* m_scoreGlobal = nullptr;
-    Ms::MasterScore* m_masterScore = nullptr;
-    NotationInteraction* m_interaction = nullptr;
-    INotationUndoStack* m_undoStackController = nullptr;
-    INotationStyle* m_style = nullptr;
-    NotationPlayback* m_playback = nullptr;
-    INotationAccessibility* m_accessibility = nullptr;
-    async::Notification m_notationChanged;
 };
 }
 }
