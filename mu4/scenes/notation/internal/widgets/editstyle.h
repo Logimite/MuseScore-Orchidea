@@ -20,21 +20,15 @@
 #define MU_NOTATIONSCENE_EDITSTYLE_H
 
 #include "ui_editstyle.h"
-#include "globals.h"
-#include "libmscore/mscore.h"
-#include "libmscore/style.h"
 #include "modularity/ioc.h"
 #include "context/iglobalcontext.h"
-
-using namespace Ms;
-
-namespace Ms {
-class Score;
-}
+#include "scenes/notation/iscenenotationconfiguration.h"
+#include "iinteractive.h"
 
 namespace mu {
 namespace scene {
 namespace notation {
+class Score;
 class EditStyle;
 
 //---------------------------------------------------------
@@ -42,7 +36,7 @@ class EditStyle;
 //---------------------------------------------------------
 
 struct StyleWidget {
-    Sid idx;
+    domain::notation::StyleId idx;
     bool showPercent;
     QObject* widget;
     QToolButton* reset;
@@ -65,23 +59,27 @@ class EditStyle : public QDialog, private Ui::EditStyleBase
     Q_OBJECT
 
     INJECT(notation, mu::context::IGlobalContext, globalContext)
+    INJECT(notation, mu::scene::notation::ISceneNotationConfiguration, configuration)
+    INJECT(notation, mu::framework::IInteractive, interactive)
 
-    QPushButton* buttonApplyToAllParts;
-    QButtonGroup* stemGroups[VOICES];
+    QPushButton* buttonApplyToAllParts = nullptr;
     QVector<StyleWidget> styleWidgets;
-    QButtonGroup* keySigNatGroup;
-    QButtonGroup* clefTypeGroup;
-    bool isTooBig;
-    bool hasShown;
+    bool isTooBig = false;
+    bool hasShown = false;
 
     virtual void showEvent(QShowEvent*);
     virtual void hideEvent(QHideEvent*);
-    QVariant getValue(Sid idx);
+    QVariant getValue(domain::notation::StyleId idx);
     void setValues();
 
-    const StyleWidget& styleWidget(Sid) const;
+    QVariant styleValue(domain::notation::StyleId id) const;
+    QVariant defaultStyleValue(domain::notation::StyleId id) const;
+    bool hasDefaultStyleValue(domain::notation::StyleId id) const;
+    void setStyleValue(domain::notation::StyleId id, const QVariant& value);
 
-    static const std::map<ElementType, EditStylePage> PAGES;
+    const StyleWidget& styleWidget(domain::notation::StyleId id) const;
+
+    static const std::map<domain::notation::ElementType, EditStylePage> PAGES;
 
 private slots:
     void selectChordDescriptionFile();
@@ -98,8 +96,8 @@ private slots:
     void resetStyleValue(int);
     void valueChanged(int);
     void textStyleChanged(int);
-    void resetTextStyle(Pid);
-    void textStyleValueChanged(Pid, QVariant);
+    void resetTextStyle(Ms::Pid);
+    void textStyleValueChanged(Ms::Pid, QVariant);
     void on_comboFBFont_currentIndexChanged(int index);
     void on_buttonTogglePagelist_clicked();
     void editUserStyleName();
@@ -108,13 +106,9 @@ private slots:
 
 public:
     EditStyle(QWidget* = nullptr);
-    EditStyle(const EditStyle& other);
-    void setPage(int no);
-    void setScore(Score* s) { cs = s; }
+    EditStyle(const EditStyle&);
 
-    void gotoElement(Element* e);
-    void gotoHeaderFooterPage();
-    static bool elementHasPage(Element* e);
+    static int metaTypeId();
 };
 }
 }
