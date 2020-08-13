@@ -22,13 +22,13 @@
 #include "../imidiportdatasender.h"
 
 #include "modularity/ioc.h"
-#include "../imidiport.h"
+#include "../imidioutport.h"
 
 namespace mu {
 namespace midi {
 class MidiPortDataSender : public IMidiPortDataSender
 {
-    INJECT(midi, IMidiPort, midiPort)
+    INJECT(midi, IMidiOutPort, midiOutPort)
 
 public:
 
