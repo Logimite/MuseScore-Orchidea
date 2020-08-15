@@ -20,7 +20,7 @@
 #define MU_DOMAIN_IMASTERNOTATION_H
 
 #include "modularity/imoduleexport.h"
-#include "inotation.h"
+#include "iexcerptnotation.h"
 #include "ret.h"
 #include "io/path.h"
 
@@ -35,11 +35,10 @@ public:
 
     virtual Ret createNew(const ScoreCreateOptions& scoreInfo) = 0;
 
-    virtual std::vector<INotationPtr> parts() const = 0;
+    virtual std::vector<IExcerptNotationPtr> excerpts() const = 0;
 };
 
 using IMasterNotationPtr = std::shared_ptr<IMasterNotation>;
-
 }
 }
 }
