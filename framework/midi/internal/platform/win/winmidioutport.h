@@ -38,8 +38,6 @@ public:
 
 private:
 
-    uint32_t message(const Event& e) const;
-
     struct Win;
     Win* m_win = nullptr;
     bool m_isConnected = false;
