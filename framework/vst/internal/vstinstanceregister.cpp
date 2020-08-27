@@ -30,15 +30,16 @@ unsigned int VSTInstanceRegister::count()
     return m_instances.size();
 }
 
-IVSTInstanceRegister::instance_id VSTInstanceRegister::addInstance(instance_ptr instance)
+instanceId VSTInstanceRegister::addInstance(instancePtr instance)
 {
     auto it = m_instances.insert(m_instances.end(), instance);
     return std::distance(m_instances.begin(), it);
 }
 
-IVSTInstanceRegister::instance_ptr VSTInstanceRegister::instance(IVSTInstanceRegister::instance_id id)
+instancePtr VSTInstanceRegister::instance(instanceId id)
 {
-    if (id < static_cast<int>(m_instances.size())) {
+    if (id != IVSTInstanceRegister::ID_NOT_SETTED
+        && id < static_cast<int>(m_instances.size())) {
         return m_instances[id];
     }
     return nullptr;

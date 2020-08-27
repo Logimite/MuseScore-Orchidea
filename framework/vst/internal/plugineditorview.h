@@ -24,17 +24,17 @@
 #include "pluginterfaces/gui/iplugview.h"
 #include "modularity/ioc.h"
 #include "framework/ui/imainwindow.h"
+#include "ui/iuiengine.h"
 
 namespace mu {
 namespace vst {
 class PluginEditorView : public QDialog, public Steinberg::IPlugFrame
 {
     Q_OBJECT
-    Q_PROPERTY(int instance_id READ instanceId WRITE setInstanceId NOTIFY instanceIdChanged)
+    Q_PROPERTY(int instanceId READ id WRITE setId NOTIFY idChanged)
     INJECT(ui, mu::framework::IMainWindow, mainWindow)
     INJECT(vst, IVSTInstanceRegister, vstInstanceRegister)
-
-    static const IVSTInstanceRegister::instance_id NOT_SETTED = -1;
+    INJECT(ui, mu::framework::IUiEngine, uiEngine)
 public:
     PluginEditorView(QWidget* parent = nullptr);
     PluginEditorView(const PluginEditorView& other);
@@ -44,12 +44,12 @@ public:
 
     static int metaTypeId();
 
-    IVSTInstanceRegister::instance_id instanceId() const { return m_instanceId; }
-    void setInstanceId(IVSTInstanceRegister::instance_id id);
+    instanceId id() const { return m_instanceId; }
+    void setId(instanceId id);
     virtual Steinberg::tresult resizeView(Steinberg::IPlugView* view, Steinberg::ViewRect* newSize) override;
 
 private:
-    IVSTInstanceRegister::instance_id m_instanceId;
+    instanceId m_instanceId;
 
     Steinberg::IPlugView* m_view;
 
@@ -59,10 +59,10 @@ private:
     void attachOriginalView();
     void attachQmlView(std::shared_ptr<PluginInstance> instance);
 
-    static std::map<IVSTInstanceRegister::instance_id, QWidget*> m_activeViews;
+    static std::map<instanceId, QWidget*> m_activeViews;
 
 signals:
-    void instanceIdChanged();
+    void idChanged();
 };
 }
 }
