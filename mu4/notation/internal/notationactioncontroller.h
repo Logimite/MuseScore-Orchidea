@@ -34,14 +34,9 @@ class NotationActionController : public actions::Actionable
 
 public:
 
-    static NotationActionController* instance()
-    {
-        static NotationActionController c;
-        return &c;
-    }
+    void init();
 
 private:
-    NotationActionController();
 
     bool canReceiveAction(const actions::ActionName& action) const override;
 
