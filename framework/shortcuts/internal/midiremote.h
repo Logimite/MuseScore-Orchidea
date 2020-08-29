@@ -30,7 +30,7 @@ public:
     MidiRemote() = default;
 
     // Setting
-    bool setIsSettingMode(bool arg) override;
+    void setIsSettingMode(bool arg) override;
     bool isSettingMode() const override;
 
     void setCurrentActionEvent(const midi::Event& ev) override;
