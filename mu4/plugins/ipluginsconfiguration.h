@@ -19,7 +19,9 @@
 #ifndef MU_PLUGINS_IPLUGINSCONFIGURATION_H
 #define MU_PLUGINS_IPLUGINSCONFIGURATION_H
 
+#include "pluginstypes.h"
 #include "modularity/imoduleexport.h"
+#include "retval.h"
 
 #include "io/path.h"
 
@@ -32,10 +34,12 @@ public:
     virtual ~IPluginsConfiguration() = default;
 
     virtual io::paths pluginsDirPaths() const = 0;
-    virtual io::path pluginsRepositoryPath() const = 0;
 
     virtual QUrl pluginsServerUrl() const = 0;
-    virtual QUrl pluginDetailsUrl(const std::string& codeKey) const = 0;
+    virtual QUrl pluginDetailsUrl(const CodeKey& codeKey) const = 0;
+
+    virtual ValCh<CodeKeyList> installedPlugins() const = 0;
+    virtual void setInstalledPlugins(const CodeKeyList& codeKeyList) = 0;
 };
 }
 
