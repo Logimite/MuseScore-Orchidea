@@ -37,16 +37,15 @@ public:
         All
     };
 
-    virtual RetVal<PluginList> plugins(PluginsStatus status = All) const = 0;
+    virtual RetVal<PluginInfoList> plugins(PluginsStatus status = All) const = 0;
 
     virtual RetValCh<framework::Progress> install(const CodeKey& codeKey) = 0;
     virtual RetValCh<framework::Progress> update(const CodeKey& codeKey) = 0;
     virtual Ret uninstall(const CodeKey& codeKey) = 0;
 
-    virtual Ret start(const CodeKey& codeKey) = 0;
-    virtual Ret stop(const CodeKey& codeKey) = 0;
+    virtual Ret run(const CodeKey& codeKey) = 0;
 
-    virtual async::Channel<Plugin> pluginChanged() const = 0;
+    virtual async::Channel<PluginInfo> pluginChanged() const = 0;
 };
 }
 
