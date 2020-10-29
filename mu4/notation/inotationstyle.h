@@ -39,6 +39,8 @@ public:
 
     virtual async::Notification styleChanged() const = 0;
 };
+
+using INotationStylePtr = std::shared_ptr<INotationStyle>;
 }
 }
 
