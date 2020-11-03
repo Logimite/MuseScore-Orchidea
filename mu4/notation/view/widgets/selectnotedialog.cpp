@@ -73,52 +73,52 @@ int SelectNoteDialog::metaTypeId()
     return QMetaType::type("SelectNoteDialog");
 }
 
-Ms::NotePattern* SelectNoteDialog::pattern() const
+SearchNoteOptions* SelectNoteDialog::noteOptions() const
 {
-    Ms::NotePattern* pattern = new Ms::NotePattern();
+    SearchNoteOptions* options = new SearchNoteOptions();
     if (sameNotehead->isChecked()) {
-        pattern->notehead = m_note->headGroup();
+        options->notehead = m_note->headGroup();
     }
     if (samePitch->isChecked()) {
-        pattern->pitch = m_note->pitch();
+        options->pitch = m_note->pitch();
     }
     if (sameString->isChecked()) {
-        pattern->string = m_note->string();
+        options->string = m_note->string();
     }
     if (sameName->isChecked()) {
-        pattern->tpc = m_note->tpc();
+        options->tpc = m_note->tpc();
     }
     if (sameType->isChecked()) {
-        pattern->noteType = m_note->noteType();
+        options->noteType = m_note->noteType();
     }
     if (sameDurationType->isChecked()) {
-        pattern->durationType = m_note->chord()->actualDurationType();
+        options->durationType = m_note->chord()->actualDurationType();
     }
 
     if (sameDurationTicks->isChecked()) {
-        pattern->durationTicks = m_note->chord()->actualTicks();
+        options->durationTicks = m_note->chord()->actualTicks();
     } else {
-        pattern->durationTicks = Ms::Fraction(-1, 1);
+        options->durationTicks = Ms::Fraction(-1, 1);
     }
 
     if (sameStaff->isChecked()) {
-        pattern->staffStart = m_note->staffIdx();
-        pattern->staffEnd = m_note->staffIdx() + 1;
+        options->staffStart = m_note->staffIdx();
+        options->staffEnd = m_note->staffIdx() + 1;
     } else if (inSelection->isChecked()) {
-        pattern->staffStart = m_note->score()->selection().staffStart();
-        pattern->staffEnd = m_note->score()->selection().staffEnd();
+        options->staffStart = m_note->score()->selection().staffStart();
+        options->staffEnd = m_note->score()->selection().staffEnd();
     } else {
-        pattern->staffStart = -1;
-        pattern->staffEnd = -1;
+        options->staffStart = -1;
+        options->staffEnd = -1;
     }
 
-    pattern->voice = sameVoice->isChecked() ? m_note->voice() : -1;
-    pattern->system = 0;
+    options->voice = sameVoice->isChecked() ? m_note->voice() : -1;
+    options->system = nullptr;
     if (sameSystem->isChecked()) {
-        pattern->system = m_note->chord()->segment()->system();
+        options->system = m_note->chord()->segment()->system();
     }
 
-    return pattern;
+    return options;
 }
 
 bool SelectNoteDialog::doReplace() const
@@ -161,6 +161,8 @@ void SelectNoteDialog::buttonClicked(QAbstractButton* button)
         break;
     case QDialogButtonBox::Cancel:
         done(0);
+        break;
+    default:
         break;
     }
 }
@@ -213,9 +215,9 @@ void SelectNoteDialog::apply() const
         return;
     }
 
-    Ms::NotePattern* pattern = this->pattern();
+    SearchElementOptions* options = noteOptions();
 
-    std::vector<Element*> elements = notationElements->searchSimilar(pattern);
+    std::vector<Element*> elements = notationElements->searchSimilar(options);
     if (elements.empty()) {
         return;
     }
@@ -239,8 +241,8 @@ void SelectNoteDialog::apply() const
             if (std::find(selesctionElements.begin(), selesctionElements.end(), element) == selesctionElements.end()) {
                 elementsToSelect.push_back(element);
             }
-
-            interaction->select(elementsToSelect, SelectType::ADD);
         }
+
+        interaction->select(elementsToSelect, SelectType::ADD);
     }
 }

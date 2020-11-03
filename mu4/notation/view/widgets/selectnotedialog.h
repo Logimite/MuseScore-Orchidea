@@ -17,7 +17,7 @@
 //  Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 //=============================================================================
 #ifndef MU_NOTATION_SELECTNOTEDIALOG_H
-#define MU_NOTATION__SELECTNOTEDIALOG_H
+#define MU_NOTATION_SELECTNOTEDIALOG_H
 
 #include "ui_selectnotedialog.h"
 
@@ -63,7 +63,7 @@ private:
     INotationElementsPtr currentNotationElements() const;
 
     void apply() const;
-    Ms::NotePattern* pattern() const;
+    SearchNoteOptions* noteOptions() const;
 
     const Ms::Note* m_note = nullptr;
 };
