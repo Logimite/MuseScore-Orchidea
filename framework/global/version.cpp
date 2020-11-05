@@ -36,7 +36,7 @@ std::string Version::fullVersion()
 {
     std::string version(VERSION);
     std::string versionLabel(VERSION_LABEL);
-    versionLabel = strings::replace(versionLabel, " ", "");
+    strings::replace(versionLabel, " ", "");
     if (!versionLabel.empty()) {
         version.append("-").append(versionLabel);
     }
