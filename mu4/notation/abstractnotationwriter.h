@@ -29,7 +29,7 @@ public:
     void abort() override;
     framework::ProgressChannel progress() const override;
 
-private:
+protected:
     framework::ProgressChannel m_progress;
 };
 }
