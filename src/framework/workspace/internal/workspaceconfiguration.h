@@ -23,10 +23,10 @@
 #include "modularity/ioc.h"
 #include "iglobalconfiguration.h"
 #include "extensions/iextensionsconfiguration.h"
+#include "async/asyncable.h"
 
-namespace mu {
-namespace workspace {
-class WorkspaceConfiguration : public IWorkspaceConfiguration
+namespace mu::workspace {
+class WorkspaceConfiguration : public IWorkspaceConfiguration, public async::Asyncable
 {
     INJECT(workspace, framework::IGlobalConfiguration, globalConfiguration)
     INJECT(workspace, extensions::IExtensionsConfiguration, extensionsConfiguration)
@@ -34,13 +34,16 @@ class WorkspaceConfiguration : public IWorkspaceConfiguration
 public:
     void init();
 
-    std::vector<io::path> workspacePaths() const override;
-    std::string currentWorkspaceName() const override;
+    io::paths workspacePaths() const override;
+
+    ValCh<std::string> currentWorkspaceName() const override;
+    void setCurrentWorkspaceName(const std::string& name) override;
 
 private:
     io::paths extensionsPaths() const;
+
+    async::Channel<std::string> m_currentWorkspaceNameChanged;
 };
-}
 }
 
 #endif // MU_WORKSPACE_WORKSPACECONFIGURATION_H
