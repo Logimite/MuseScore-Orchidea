@@ -22,10 +22,11 @@
 #include <vector>
 #include <QRectF>
 #include <QMimeData>
-#include "notationtypes.h"
 
-namespace mu {
-namespace notation {
+#include "notationtypes.h"
+#include "internal/inotationselectionrange.h"
+
+namespace mu::notation {
 class INotationSelection
 {
 public:
@@ -40,15 +41,12 @@ public:
     virtual Element* element() const = 0;
     virtual std::vector<Element*> elements() const = 0;
 
-    virtual SelectionRange range() const = 0;
-
     virtual QRectF canvasBoundingRect() const = 0;
 
-    virtual std::vector<QRectF> rangeBoundingArea() const = 0;
+    virtual INotationSelectionRangePtr range() const = 0;
 };
 
 using INotationSelectionPtr = std::shared_ptr<INotationSelection>;
-}
 }
 
 #endif // MU_NOTATION_INOTATIONSELECTION_H
