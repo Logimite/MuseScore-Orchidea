@@ -22,11 +22,13 @@
 
 #include "itelemetryservice.h"
 
-#include <QSettings>
+#include "modularity/ioc.h"
+#include "itelemetryconfiguration.h"
 
 namespace mu::telemetry {
 class TelemetryService : public ITelemetryService
 {
+    INJECT(telemetry, ITelemetryConfiguration, configuration)
 public:
     TelemetryService() = default;
 
@@ -38,8 +40,6 @@ public:
 
 private:
     bool isTelemetryAllowed() const;
-
-    QSettings m_settings;
 };
 }
 
