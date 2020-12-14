@@ -31,11 +31,7 @@
 class ModulesSetup
 {
 public:
-    static ModulesSetup* instance()
-    {
-        static ModulesSetup s;
-        return &s;
-    }
+    static ModulesSetup* instance();
 
     void setup();
     void deinit();
