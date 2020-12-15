@@ -23,13 +23,13 @@
 
 #include "../ishortcutsregister.h"
 #include "modularity/ioc.h"
-#include "iglobalconfiguration.h"
+#include "ishortcutsconfiguration.h"
 
-namespace mu {
-namespace shortcuts {
+namespace mu::shortcuts {
 class ShortcutsRegister : public IShortcutsRegister
 {
-    INJECT(shortcut, framework::IGlobalConfiguration, globalConfiguration)
+    INJECT(shortcuts, IShortcutsConfiguration, configuration)
+
 public:
 
     ShortcutsRegister() = default;
@@ -47,7 +47,6 @@ private:
 
     std::list<Shortcut> m_shortcuts;
 };
-}
 }
 
 #endif // MU_SHORTCUTS_SHORTCUTSREGISTER_H
