@@ -21,13 +21,18 @@
 #include <gmock/gmock.h>
 
 #include "framework/global/runtime.h"
+#include "environment.h"
 
 GTEST_API_ int main(int argc, char** argv)
 {
     QGuiApplication app(argc, argv);
 
+    qputenv("QML_DISABLE_DISK_CACHE", "true");
+
     mu::runtime::mainThreadId(); //! NOTE Needs only call
     mu::runtime::setThreadName("main");
+
+    mu::testing::Environment::setup();
 
     testing::InitGoogleMock(&argc, argv);
     return RUN_ALL_TESTS();
