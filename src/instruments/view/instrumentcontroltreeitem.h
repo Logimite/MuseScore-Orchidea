@@ -23,15 +23,14 @@
 
 #include "modularity/ioc.h"
 #include "notation/inotationparts.h"
-#include "iinteractive.h"
+#include "iselectinstrumentscenario.h"
 
-namespace mu {
-namespace instruments {
+namespace mu::instruments {
 class InstrumentControlTreeItem : public AbstractInstrumentPanelTreeItem
 {
     Q_OBJECT
 
-    INJECT(instruments, framework::IInteractive, interactive)
+    INJECT(instruments, ISelectInstrumentsScenario, selectInstrumentsScenario)
 
 public:
     explicit InstrumentControlTreeItem(notation::INotationPartsPtr notationParts, QObject* parent = nullptr);
@@ -42,11 +41,8 @@ public:
     void setPartId(const QString& id);
 
 private:
-    notation::IDList partsInstrumentIds() const;
-
     QString m_partId;
 };
-}
 }
 
 #endif // MU_INSTRUMENTS_INSTRUMENTCONTROLTREEITEM_H
