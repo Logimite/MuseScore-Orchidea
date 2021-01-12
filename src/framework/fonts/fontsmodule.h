@@ -21,17 +21,18 @@
 
 #include "modularity/imodulesetup.h"
 
-namespace mu {
-namespace fonts {
+namespace mu::fonts {
 class FontsModule : public framework::IModuleSetup
 {
 public:
 
     std::string moduleName() const override;
+
     void registerResources() override;
     void registerExports() override;
+
+    void onInit(const framework::IApplication::RunMode&) override;
 };
-}
 }
 
 #endif // MU_FONTS_FONTSMODULE_H
