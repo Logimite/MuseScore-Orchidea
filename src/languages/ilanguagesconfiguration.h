@@ -24,8 +24,7 @@
 #include "io/path.h"
 #include "languagestypes.h"
 
-namespace mu {
-namespace languages {
+namespace mu::languages {
 class ILanguagesConfiguration : MODULE_EXPORT_INTERFACE
 {
     INTERFACE_ID(ILanguagesConfiguration)
@@ -48,7 +47,6 @@ public:
     virtual io::paths languageFilePaths(const QString& languageCode) const = 0;
     virtual io::path languageArchivePath(const QString& languageCode) const = 0;
 };
-}
 }
 
 #endif // MU_LANGUAGES_ILANGUAGESCONFIGURATION_H

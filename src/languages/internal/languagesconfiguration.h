@@ -24,8 +24,7 @@
 #include "iglobalconfiguration.h"
 #include "framework/system/ifilesystem.h"
 
-namespace mu {
-namespace languages {
+namespace mu::languages {
 class LanguagesConfiguration : public ILanguagesConfiguration
 {
     INJECT(languages, framework::IGlobalConfiguration, globalConfiguration)
@@ -55,7 +54,6 @@ private:
 
     async::Channel<LanguagesHash> m_languagesHashChanged;
 };
-}
 }
 
 #endif // MU_LANGUAGES_LANGUAGESCONFIGURATION_H

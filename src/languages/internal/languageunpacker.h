@@ -25,8 +25,7 @@
 
 class MQZipReader;
 
-namespace mu {
-namespace languages {
+namespace mu::languages {
 class LanguageUnpacker : public ILanguageUnpacker
 {
 public:
@@ -39,7 +38,6 @@ private:
     Ret removePreviousVersion(const QString& path, const QString& languageCode) const;
     Ret unzip(const MQZipReader* zip, const QString& destination) const;
 };
-}
 }
 
 #endif // MU_LANGUAGES_LANGUAGEUNPACKER_H
