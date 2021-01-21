@@ -24,8 +24,7 @@
 #include "iglobalconfiguration.h"
 #include "framework/system/ifilesystem.h"
 
-namespace mu {
-namespace extensions {
+namespace mu::extensions {
 class ExtensionsConfiguration : public IExtensionsConfiguration
 {
     INJECT(extensions, framework::IGlobalConfiguration, globalConfiguration)
@@ -66,7 +65,6 @@ private:
 
     async::Channel<ExtensionsHash> m_extensionHashChanged;
 };
-}
 }
 
 #endif // MU_EXTENSIONS_EXTENSIONSCONFIGURATION_H

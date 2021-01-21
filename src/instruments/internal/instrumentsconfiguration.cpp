@@ -40,8 +40,5 @@ mu::io::paths InstrumentsConfiguration::instrumentPaths() const
 
 mu::io::paths InstrumentsConfiguration::extensionsPaths() const
 {
-    if (extensionsConfigurator()) {
-        return extensionsConfigurator()->instrumentsPaths();
-    }
-    return {};
+    return extensionsConfigurator()->instrumentsPaths();
 }
