@@ -23,13 +23,12 @@
 
 #include "modularity/ioc.h"
 #include "irpcchannel.h"
-#include "iaudioengine.h"
+#include "../audioengine.h"
 
 namespace mu::audio::rpc {
 class RpcController : public async::Asyncable
 {
     INJECT(audio, IRpcChannel, rpcChannel)
-    INJECT(audio, IAudioEngine, audioEngine)
 
 public:
     RpcController() = default;
@@ -39,8 +38,15 @@ public:
 private:
 
     using Call = std::function<void (const Args& args)>;
+    using Calls = std::map<Method, Call>;
 
+    AudioEngine* audioEngine() const;
     ISequencerPtr sequencer() const;
+
+    void bindMethod(Calls& calls, const Method& method, const Call& call);
+    void doCall(const Calls& calls, const Msg& msg);
+
+    void audioEngineHandle(const Msg& msg);
     void sequencerHandle(const Msg& msg);
 };
 }
