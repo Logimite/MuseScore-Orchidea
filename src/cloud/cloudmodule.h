@@ -21,8 +21,7 @@
 
 #include "modularity/imodulesetup.h"
 
-namespace mu {
-namespace cloud {
+namespace mu::cloud {
 class CloudModule : public framework::IModuleSetup
 {
 public:
@@ -33,6 +32,5 @@ public:
     void onInit(const framework::IApplication::RunMode& mode) override;
 };
 }
-}
 
-#endif // MU_CLOUD_ACCOUNTMODULE_H
+#endif // MU_CLOUD_CLOUDMODULE_H
