@@ -21,8 +21,7 @@
 
 #include "../iplaybackconfiguration.h"
 
-namespace mu {
-namespace playback {
+namespace mu::playback {
 class PlaybackConfiguration : public IPlaybackConfiguration
 {
 public:
@@ -30,7 +29,6 @@ public:
     bool isPlayElementOnClick() const override;
     bool isPlayHarmonyOnClick() const override;
 };
-}
 }
 
 #endif // MU_PLAYBACK_PLAYBACKCONFIGURATION_H
