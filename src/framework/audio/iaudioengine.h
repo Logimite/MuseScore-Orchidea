@@ -29,7 +29,7 @@
 #include "iaudiodriver.h"
 #include "iaudiobuffer.h"
 #include "imixer.h"
-#include "midi/isynthesizer.h"
+#include "internal/synthesizers/isynthesizer.h"
 
 namespace mu::audio {
 class IAudioEngine : MODULE_EXPORT_INTERFACE
@@ -43,7 +43,7 @@ public:
     virtual async::Channel<bool> initChanged() const = 0;
     virtual unsigned int sampleRate() const = 0;
     virtual ISequencerPtr sequencer() const = 0;
-    virtual unsigned int startSynthesizer(std::shared_ptr<midi::ISynthesizer> s) = 0;
+    virtual unsigned int startSynthesizer(synth::ISynthesizerPtr synthesizer) = 0;
     virtual IMixerPtr mixer() const = 0;
     virtual IAudioBufferPtr buffer() const = 0;
     virtual void setBuffer(IAudioBufferPtr) = 0;
