@@ -22,8 +22,7 @@
 #include <QQuickPaintedItem>
 #include <QPainter>
 
-namespace mu {
-namespace userscores {
+namespace mu::userscores {
 class ScoreThumbnail : public QQuickPaintedItem
 {
     Q_OBJECT
@@ -39,7 +38,6 @@ protected:
 private:
     QPixmap m_thumbnail;
 };
-}
 }
 
 #endif // MU_USERSCORES_SCORETHUMBNAIL_H
