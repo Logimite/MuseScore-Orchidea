@@ -28,7 +28,6 @@ class ImportExportModule : public framework::IModuleSetup
 public:
 
     std::string moduleName() const override;
-    void registerResources() override;
     void registerExports() override;
     void onInit(const framework::IApplication::RunMode& mode) override;
 };
