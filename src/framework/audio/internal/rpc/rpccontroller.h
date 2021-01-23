@@ -40,11 +40,11 @@ private:
     using Call = std::function<void (const Args& args)>;
     using Calls = std::map<Method, Call>;
 
-    AudioEngine* audioEngine() const;
-    ISequencerPtr sequencer() const;
-
     void bindMethod(Calls& calls, const Method& method, const Call& call);
     void doCall(const Calls& calls, const Msg& msg);
+
+    AudioEngine* audioEngine() const;
+    ISequencerPtr sequencer() const;
 
     void audioEngineHandle(const Msg& msg);
     void sequencerHandle(const Msg& msg);
