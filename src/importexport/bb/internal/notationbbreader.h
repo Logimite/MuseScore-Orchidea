@@ -16,8 +16,8 @@
 //  along with this program; if not, write to the Free Software
 //  Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 //=============================================================================
-#ifndef MU_IMPORTEXPORT_NOTATIONBBREADER_H
-#define MU_IMPORTEXPORT_NOTATIONBBREADER_H
+#ifndef MU_IEXBB_NOTATIONBBREADER_H
+#define MU_IEXBB_NOTATIONBBREADER_H
 
 #include "notation/inotationreader.h"
 
@@ -30,4 +30,4 @@ public:
 };
 }
 
-#endif // MU_IMPORTEXPORT_NOTATIONBBREADER_H
+#endif // MU_IEXBB_NOTATIONBBREADER_H
