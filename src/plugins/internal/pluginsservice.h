@@ -28,8 +28,7 @@
 #include "io/path.h"
 #include "async/asyncable.h"
 
-namespace mu {
-namespace plugins {
+namespace mu::plugins {
 class PluginsService : public IPluginsService, public async::Asyncable
 {
     INJECT(plugins, IPluginsConfiguration, configuration)
@@ -61,7 +60,6 @@ private:
 
     async::Channel<PluginInfo> m_pluginChanged;
 };
-}
 }
 
 #endif // MU_PLUGINS_PLUGINSSERVICE_H

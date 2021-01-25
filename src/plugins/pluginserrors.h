@@ -22,8 +22,7 @@
 #include "ret.h"
 #include "translation.h"
 
-namespace mu {
-namespace plugins {
+namespace mu::plugins {
 enum class Err {
     Undefined       = int(Ret::Code::Undefined),
     NoError         = int(Ret::Code::Ok),
@@ -44,7 +43,6 @@ inline Ret make_ret(Err e)
     }
 
     return Ret(static_cast<int>(e));
-}
 }
 }
 
