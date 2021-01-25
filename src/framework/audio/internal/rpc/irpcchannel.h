@@ -19,6 +19,7 @@
 #ifndef MU_AUDIO_IRPCCHANNEL_H
 #define MU_AUDIO_IRPCCHANNEL_H
 
+#include <memory>
 #include <functional>
 
 #include "modularity/imoduleexport.h"
@@ -42,6 +43,8 @@ public:
     virtual ListenID listen(Handler h) = 0;
     virtual void unlisten(ListenID id) = 0;
 };
+
+using IRpcChannelPtr = std::shared_ptr<IRpcChannel>;
 }
 
 #endif // MU_AUDIO_IRPCCHANNEL_H

@@ -40,6 +40,11 @@ void AudioSanitizer::setupWorkerThread()
     s_as_workerThreadID = std::this_thread::get_id();
 }
 
+std::thread::id AudioSanitizer::workerThread()
+{
+    return s_as_workerThreadID;
+}
+
 bool AudioSanitizer::isWorkerThread()
 {
     return std::this_thread::get_id() == s_as_workerThreadID;
