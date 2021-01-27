@@ -36,3 +36,8 @@ std::string GuitarProConfiguration::importGuitarProCharset() const
 {
     return settings()->value(IMPORT_GUITARPRO_CHARSET_KEY).toString();
 }
+
+void GuitarProConfiguration::setImportGuitarProCharset(const std::string& charset)
+{
+    settings()->setValue(IMPORT_GUITARPRO_CHARSET_KEY, Val(charset));
+}
