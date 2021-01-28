@@ -20,14 +20,21 @@
 #define MU_PLAYBACK_PLAYBACKCONFIGURATION_H
 
 #include "../iplaybackconfiguration.h"
+#include "notation/inotationconfiguration.h"
+
+#include "modularity/ioc.h"
 
 namespace mu::playback {
 class PlaybackConfiguration : public IPlaybackConfiguration
 {
-public:
+    INJECT(playback, notation::INotationConfiguration, notationConfiguration)
 
+public:
     bool isPlayElementOnClick() const override;
     bool isPlayHarmonyOnClick() const override;
+
+    bool isMidiInputEnabled() const override;
+    void setIsMidiInputEnabled(bool enabled) override;
 };
 }
 
