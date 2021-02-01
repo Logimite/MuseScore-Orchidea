@@ -27,8 +27,6 @@ class ImportexportConfiguration : public IImportexportConfiguration
 public:
     void init();
 
-    int midiShortestNote() const override; // ticks
-
     std::string importOvertuneCharset() const override;
 
     std::string importGuitarProCharset() const override;
