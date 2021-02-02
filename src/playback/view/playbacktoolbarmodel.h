@@ -29,6 +29,7 @@
 #include "actions/actiontypes.h"
 #include "uicomponents/uicomponentstypes.h"
 #include "workspace/iworkspacemanager.h"
+#include "iinteractive.h"
 
 namespace mu::playback {
 class PlaybackToolBarModel : public QAbstractListModel, public async::Asyncable
@@ -39,6 +40,7 @@ class PlaybackToolBarModel : public QAbstractListModel, public async::Asyncable
     INJECT(playback, actions::IActionsRegister, actionsRegister)
     INJECT(playback, IPlaybackController, playbackController)
     INJECT(playback, workspace::IWorkspaceManager, workspaceManager)
+    INJECT(playback, framework::IInteractive, interactive)
 
     Q_PROPERTY(qreal playPosition READ playPosition WRITE setPlayPosition NOTIFY playPositionChanged)
 
@@ -74,7 +76,7 @@ private:
     actions::ActionList currentWorkspaceActions() const;
 
     uicomponents::MenuItem& item(const actions::ActionCode& actionCode);
-    uicomponents::MenuItem buildSettingsItem() const;
+    uicomponents::MenuItem settingsItem() const;
 
     QList<uicomponents::MenuItem> m_items;
 };
