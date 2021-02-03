@@ -27,8 +27,6 @@ class ImportexportConfiguration : public IImportexportConfiguration
 public:
     void init();
 
-    std::string importOvertuneCharset() const override;
-
     std::string importGuitarProCharset() const override;
 
     int exportPdfDpiResolution() const override;
