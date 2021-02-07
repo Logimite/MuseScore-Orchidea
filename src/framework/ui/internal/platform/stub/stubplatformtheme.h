@@ -20,7 +20,7 @@
 #ifndef MU_UI_STUBPLATFORMTHEME_H
 #define MU_UI_STUBPLATFORMTHEME_H
 
-#include "ui/iplatformtheme.h"
+#include "iplatformtheme.h"
 
 namespace mu::ui {
 class StubPlatformTheme : public IPlatformTheme
@@ -28,6 +28,8 @@ class StubPlatformTheme : public IPlatformTheme
 public:
     StubPlatformTheme() = default;
     ~StubPlatformTheme() = default;
+
+    void init() override;
 
     bool isFollowSystemThemeAvailable() const override;
 
