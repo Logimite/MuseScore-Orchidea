@@ -20,13 +20,14 @@
 #ifndef MU_PALETTE_PALETTEACTIONSCONTROLLER_H
 #define MU_PALETTE_PALETTEACTIONSCONTROLLER_H
 
+#include "modularity/ioc.h"
 #include "actions/actionable.h"
 #include "actions/iactionsdispatcher.h"
 #include "iinteractive.h"
-#include "modularity/ioc.h"
+#include "ipaletteactionscontroller.h"
 
 namespace mu::palette {
-class PaletteActionsController : public actions::Actionable
+class PaletteActionsController : public IPaletteActionsController, public actions::Actionable
 {
     INJECT(palette, actions::IActionsDispatcher, dispatcher)
     INJECT(palette, framework::IInteractive, interactive)
@@ -34,8 +35,12 @@ class PaletteActionsController : public actions::Actionable
 public:
     void init();
 
+    ValCh<bool> isMasterPaletteOpened() const override;
+
 private:
-    void openMasterPalette();
+    void toggleMasterPalette();
+
+    async::Channel<bool> m_masterPaletteOpenChannel;
 };
 }
 
