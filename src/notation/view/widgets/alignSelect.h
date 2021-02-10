@@ -2,7 +2,7 @@
 //  MuseScore
 //  Music Composition & Notation
 //
-//  Copyright (C) 2020 MuseScore BVBA and others
+//  Copyright (C) 2021 MuseScore BVBA and others
 //
 //  This program is free software; you can redistribute it and/or modify
 //  it under the terms of the GNU General Public License version 2.
@@ -22,33 +22,28 @@
 #include "ui_align_select.h"
 #include "libmscore/types.h"
 
-namespace mu {
-namespace notation {
-//---------------------------------------------------------
-//   AlignSelect
-//---------------------------------------------------------
-
+namespace mu::notation {
 class AlignSelect : public QWidget, public Ui::AlignSelect
 {
     Q_OBJECT
 
-    QButtonGroup * g1;
+public:
+    AlignSelect(QWidget* parent);
+    Ms::Align align() const;
+    void setAlign(Ms::Align);
+
+signals:
+    void alignChanged(Ms::Align);
+
+private:
+    QButtonGroup* g1;
     QButtonGroup* g2;
 
     void blockAlign(bool val);
 
 private slots:
     void _alignChanged();
-
-signals:
-    void alignChanged(Ms::Align);
-
-public:
-    AlignSelect(QWidget* parent);
-    Ms::Align align() const;
-    void setAlign(Ms::Align);
 };
-}
 }
 
 #endif // MU_NOTATION_ALIGNSELECT_H
