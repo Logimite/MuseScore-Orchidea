@@ -20,9 +20,9 @@
 #define MU_FRAMEWORK_GLOBALCONFIGURATION_H
 
 #include "../iglobalconfiguration.h"
+#include "modularity/ioc.h"
 
-namespace mu {
-namespace framework {
+namespace mu::framework {
 class GlobalConfiguration : public IGlobalConfiguration
 {
 public:
@@ -38,12 +38,11 @@ public:
     bool enableExperimental() const override;
 
 private:
-
     QString getSharePath() const;
 
     mutable io::path m_sharePath;
     mutable io::path m_dataPath;
 };
 }
-}
+
 #endif // MU_FRAMEWORK_GLOBALCONFIGURATION_H
