@@ -14,7 +14,7 @@
     </identification>
   <part-list>
     <score-part id="P1">
-      <part-name print-object="no">Voice</part-name>
+      <part-name>Voice</part-name>
       <score-instrument id="P1-I1">
         <instrument-name>Voice</instrument-name>
         </score-instrument>
