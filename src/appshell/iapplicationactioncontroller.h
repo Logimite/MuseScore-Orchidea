@@ -27,7 +27,7 @@ class IApplicationActionController : MODULE_EXPORT_INTERFACE
 {
     INTERFACE_ID(IApplicationActionController)
 public:
-    ~IApplicationActionController() = default;
+    virtual ~IApplicationActionController() = default;
 
     virtual ValCh<bool> isFullScreen() const = 0;
 };
