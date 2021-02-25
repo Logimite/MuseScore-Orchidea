@@ -22,14 +22,17 @@
 #include "modularity/ioc.h"
 #include "actions/iactionsdispatcher.h"
 #include "actions/actionable.h"
+#include "ui/imainwindow.h"
+#include "iapplicationactioncontroller.h"
 #include "languages/ilanguagesservice.h"
 #include "iinteractive.h"
 #include "iappshellconfiguration.h"
 
 namespace mu::appshell {
-class ApplicationActionController : public actions::Actionable
+class ApplicationActionController : public IApplicationActionController, public actions::Actionable
 {
     INJECT(appshell, actions::IActionsDispatcher, dispatcher)
+    INJECT(appshell, ui::IMainWindow, mainWindow)
     INJECT(appshell, languages::ILanguagesService, languagesService)
     INJECT(appshell, framework::IInteractive, interactive)
     INJECT(appshell, IAppShellConfiguration, configuration)
@@ -37,8 +40,11 @@ class ApplicationActionController : public actions::Actionable
 public:
     void init();
 
+    ValCh<bool> isFullScreen() const override;
+
 private:
     void quit();
+    void toggleFullScreen();
     void openAboutQtDialog();
 
     void openOnlineHandbookPage();
@@ -47,6 +53,8 @@ private:
     void openLeaveFeedbackPage();
 
     void revertToFactorySettings();
+
+    async::Channel<bool> m_fullScreenChannel;
 };
 }
 
