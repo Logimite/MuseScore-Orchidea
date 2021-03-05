@@ -32,7 +32,7 @@ class FormatMenuController : public async::Asyncable
 public:
     FormatMenuController();
 
-    async::Channel<std::vector<actions::ActionCode>> actionsAvailableChanged() const;
+    async::Channel<std::vector<actions::ActionCode> > actionsAvailableChanged() const;
 
     bool isEditStyleAvailable() const;
     bool isPageSettingsAvailable() const;
@@ -45,7 +45,7 @@ public:
 private:
     std::string resetableValueTypeActionCode(notation::ResettableValueType valueType) const;
 
-    async::Channel<std::vector<actions::ActionCode>> m_actionsReceiveAvailableChanged;
+    async::Channel<std::vector<actions::ActionCode> > m_actionsReceiveAvailableChanged;
 };
 }
 
