@@ -78,12 +78,11 @@ public:
     // drawing functions
     void fillPath(const QPainterPath& path, const QBrush& brush) override;
     void drawPath(const QPainterPath& path) override;
+    void strokePath(const QPainterPath& path, const QPen& pen) override;
 
     void drawLines(const QLineF* lines, int lineCount) override;
-    void drawLines(const QPointF* pointPairs, int lineCount) override;
 
     void drawRects(const QRectF* rects, int rectCount) override;
-    void drawRoundedRect(const QRectF& rect, qreal xRadius, qreal yRadius, Qt::SizeMode mode = Qt::AbsoluteSize) override;
 
     void drawEllipse(const QRectF& r) override;
 
@@ -92,14 +91,12 @@ public:
     void drawPolygon(const QPointF* points, int pointCount, Qt::FillRule fillRule = Qt::OddEvenFill) override;
     void drawConvexPolygon(const QPointF* points, int pointCount) override;
 
-    void drawArc(const QRectF& rect, int a, int alen) override;
-
     void drawText(const QPointF& p, const QString& s) override;
-    void drawText(const QRectF& r, int flags, const QString& text, QRectF* br = nullptr) override;
+    void drawText(const QRectF& r, int flags, const QString& text) override;
 
     void drawGlyphRun(const QPointF& position, const QGlyphRun& glyphRun) override;
 
-    void fillRect(const QRectF& r, const QColor& color) override;
+    void fillRect(const QRectF& r, const QBrush& brush) override;
 
     void drawPixmap(const QPointF& p, const QPixmap& pm) override;
     void drawTiledPixmap(const QRectF& rect, const QPixmap& pm, const QPointF& offset = QPointF()) override;
