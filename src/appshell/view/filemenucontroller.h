@@ -32,7 +32,6 @@ class FileMenuController : public async::Asyncable
 public:
     FileMenuController();
 
-    bool isActionAvailable(const actions::ActionCode& actionCode) const;
     async::Channel<std::vector<actions::ActionCode>> actionsAvailableChanged() const;
 
     bool isNewAvailable() const;
