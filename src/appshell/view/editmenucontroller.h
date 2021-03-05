@@ -16,8 +16,8 @@
 //  along with this program; if not, write to the Free Software
 //  Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 //=============================================================================
-#ifndef MU_NOTATION_IEDITMENUCONTROLLER_H
-#define MU_NOTATION_IEDITMENUCONTROLLER_H
+#ifndef MU_NOTATION_EDITMENUCONTROLLER_H
+#define MU_NOTATION_EDITMENUCONTROLLER_H
 
 #include "modularity/ioc.h"
 #include "async/asyncable.h"
@@ -53,4 +53,4 @@ private:
 };
 }
 
-#endif // MU_NOTATION_IEDITMENUCONTROLLER_H
+#endif // MU_NOTATION_EDITMENUCONTROLLER_H
