@@ -25,6 +25,9 @@
 #include "internal/autobot.h"
 #include "view/autobotmodel.h"
 
+#include "libmscore/draw/painter.h"
+#include "internal/draw/abpaintprovider.h"
+
 using namespace mu::autobot;
 
 static const std::shared_ptr<Autobot> s_autobot = std::make_shared<Autobot>();
@@ -37,6 +40,8 @@ std::string AutobotModule::moduleName() const
 void AutobotModule::registerExports()
 {
     framework::ioc()->registerExport<IAutobot>(moduleName(), s_autobot);
+
+    //draw::Painter::extended = AbPaintProvider::instance();
 }
 
 void AutobotModule::registerUiTypes()
