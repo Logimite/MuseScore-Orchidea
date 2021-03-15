@@ -31,3 +31,8 @@ mu::io::path AutobotConfiguration::drawDataPath() const
 {
     return dataPath() + "/draw_data";
 }
+
+mu::io::path AutobotConfiguration::scoreDrawData(const io::path& scorePath) const
+{
+    return drawDataPath() + "/" + io::basename(scorePath) + ".json";
+}
