@@ -32,12 +32,12 @@ public:
     void beginTarget(const std::string& name) override;
     bool endTarget(bool endDraw = false) override;
 
-    const draw::DrawBuffer& notationViewBuffer() const;
+    const draw::DrawData& notationViewDrawData() const;
 
 private:
     AbPaintProvider();
 
-    draw::DrawBuffer m_notationViewDrawBuf;
+    draw::DrawData m_notationViewDrawData;
 };
 }
 
