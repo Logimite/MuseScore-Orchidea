@@ -22,6 +22,7 @@
 
 #include "log.h"
 #include "../draw/abpaintprovider.h"
+#include "libmscore/draw/drawbufferjson.h"
 
 using namespace mu::autobot;
 
@@ -37,10 +38,13 @@ void AbDrawSerializationStep::doRun(AbContext ctx)
         }
     }
 
-    QByteArray data = AbPaintProvider::instance()->serialize();
+    const draw::DrawBuffer& buf = AbPaintProvider::instance()->notationViewBuffer();
+    ctx.setVal<draw::DrawBufferPtr>(AbContext::Key::CurDrawBuf, std::make_shared<draw::DrawBuffer>(buf));
+
+    QByteArray data = draw::DrawBufferJson::toJson(buf);
 
     io::path scorePath = ctx.val<io::path>(AbContext::Key::ScoreFile);
-    io::path filePath = drawDataPath + "/" + io::basename(scorePath) + ".json";
+    io::path filePath = configuration()->scoreDrawData(scorePath);
     QFile file(filePath.toQString());
     if (!file.open(QIODevice::WriteOnly)) {
         LOGE() << "failed open file to write draw data, path: " << filePath;
