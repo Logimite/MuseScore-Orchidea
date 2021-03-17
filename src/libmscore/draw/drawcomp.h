@@ -28,25 +28,6 @@ class DrawComp
 {
 public:
 
-    struct Diff {
-        DrawDataPtr dataAdded;
-        DrawDataPtr dataRemoved;
-
-        bool empty() const
-        {
-            bool ret = true;
-            if (dataAdded) {
-                ret = dataAdded->objects.empty();
-            }
-
-            if (ret && dataRemoved) {
-                ret = dataRemoved->objects.empty();
-            }
-
-            return ret;
-        }
-    };
-
     struct Tolerance {
         double base = -1.0;
         Tolerance() {}
