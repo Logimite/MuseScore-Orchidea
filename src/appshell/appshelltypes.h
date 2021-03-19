@@ -40,6 +40,14 @@ enum class PanelType
     ComparisonTool
 };
 using PanelTypeList = std::vector<PanelType>;
+
+enum class StartupSessionType
+{
+    StartEmpty,
+    ContinueLastSession,
+    StartWithNewScore,
+    StartWithScore
+};
 }
 
 #endif // MU_APPSHELL_APPSHELLTYPES_H
