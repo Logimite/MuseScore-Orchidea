@@ -22,8 +22,8 @@
 using namespace mu::autobot;
 using namespace mu::actions;
 
-AbScoreZoom::AbScoreZoom(int percent)
-    : m_percent(percent)
+AbScoreZoom::AbScoreZoom(int percent, Delay delay)
+    : AbBaseStep(delay), m_percent(percent)
 {
 }
 
