@@ -21,18 +21,21 @@
 
 #include <QObject>
 #include <QQmlParserStatus>
+#include <QList>
+
 #include "../ikeynavigationsection.h"
 
 #include "modularity/ioc.h"
 #include "../ikeynavigationcontroller.h"
 
 namespace mu::ui {
+class KeyNavigationSubSection;
 class KeyNavigationSection : public QObject, public IKeyNavigationSection, public QQmlParserStatus
 {
     Q_OBJECT
     Q_INTERFACES(QQmlParserStatus)
-    Q_PROPERTY(QString name READ name WRITE setName NOTIFY nameChanged)
-    Q_PROPERTY(int order READ order WRITE setOrder NOTIFY orderChanged)
+    Q_PROPERTY(QString name READ name WRITE setName)
+    Q_PROPERTY(int order READ order WRITE setOrder)
 
     Q_PROPERTY(bool enabled READ enabled WRITE setEnabled NOTIFY enabledChanged)
     Q_PROPERTY(bool active READ active NOTIFY activeChanged)
@@ -48,10 +51,13 @@ public:
     bool enabled() const override;
     bool active() const override;
     void setActive(bool active) override;
+    const QList<IKeyNavigationSubSection*>& subsections() const override;
 
     // QQmlParserStatus
     void classBegin() override;
     void componentComplete() override;
+
+    void addSubSection(IKeyNavigationSubSection* s);
 
 public slots:
     void setName(QString name);
@@ -59,16 +65,16 @@ public slots:
     void setEnabled(bool enabled);
 
 signals:
-    void nameChanged(QString name);
-    void activeChanged(bool active);
-    void orderChanged(int order);
     void enabledChanged(bool enabled);
+    void activeChanged(bool active);
 
 private:
     QString m_name;
     int m_order = -1;
     bool m_active = false;
     bool m_enabled = true;
+
+    QList<IKeyNavigationSubSection*> m_subsections;
 };
 }
 

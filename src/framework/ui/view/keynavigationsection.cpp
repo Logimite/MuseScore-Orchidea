@@ -34,12 +34,7 @@ KeyNavigationSection::~KeyNavigationSection()
 
 void KeyNavigationSection::setName(QString name)
 {
-    if (m_name == name) {
-        return;
-    }
-
     m_name = name;
-    emit nameChanged(m_name);
 }
 
 QString KeyNavigationSection::name() const
@@ -49,12 +44,7 @@ QString KeyNavigationSection::name() const
 
 void KeyNavigationSection::setOrder(int order)
 {
-    if (m_order == order) {
-        return;
-    }
-
     m_order = order;
-    emit orderChanged(m_order);
 }
 
 int KeyNavigationSection::order() const
@@ -100,5 +90,24 @@ void KeyNavigationSection::componentComplete()
 {
     //! NOTE Reg after set properties.
     LOGD() << "Completed: " << m_name << ", order: " << m_order;
+
+    IF_ASSERT_FAILED(!m_name.isEmpty()) {
+        return;
+    }
+
+    IF_ASSERT_FAILED(m_order > -1) {
+        return;
+    }
+
     keyNavigationController()->reg(this);
+}
+
+void KeyNavigationSection::addSubSection(IKeyNavigationSubSection* s)
+{
+    m_subsections.append(s);
+}
+
+const QList<IKeyNavigationSubSection*>& KeyNavigationSection::subsections() const
+{
+    return m_subsections;
 }
