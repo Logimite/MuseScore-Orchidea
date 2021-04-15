@@ -42,6 +42,8 @@ public:
     Q_INVOKABLE void reload();
 
 signals:
+    void beforeReload();
+    void afterReload();
     void sectionsChanged();
 
 private:
