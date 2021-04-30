@@ -33,6 +33,6 @@ PopupViewButton {
 
     TextPopup {
         id: textPopup
-        navigation.parentControl: root.navigation
+        navigationParentControl: root.navigation
     }
 }
