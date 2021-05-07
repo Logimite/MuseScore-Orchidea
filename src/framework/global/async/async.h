@@ -23,10 +23,8 @@
 #define MU_ASYNC_ASYNC_H
 
 #include "thirdparty/deto_async/async/async.h"
-namespace mu {
-namespace async {
+namespace mu::async {
 using Async = deto::async::Async;
-}
 }
 
 #endif // MU_ASYNC_ASYNC_H
