@@ -23,7 +23,7 @@
 #define MU_ACCESSIBILITY_ACCESSIBLEOBJECT_H
 
 #include <QObject>
-#include "../iaccessibility.h"
+#include "../iaccessible.h"
 
 namespace mu::accessibility {
 class AccessibilityController;
@@ -31,15 +31,15 @@ class AccessibleObject : public QObject
 {
     Q_OBJECT
 public:
-    explicit AccessibleObject(IAccessibility* item);
+    explicit AccessibleObject(IAccessible* item);
 
     void setController(std::shared_ptr<AccessibilityController> controller);
     const std::shared_ptr<AccessibilityController>& controller() const;
 
-    IAccessibility* item() const;
+    IAccessible* item() const;
 
 private:
-    IAccessibility* m_item = nullptr;
+    IAccessible* m_item = nullptr;
     std::shared_ptr<AccessibilityController> m_controller;
 };
 }
