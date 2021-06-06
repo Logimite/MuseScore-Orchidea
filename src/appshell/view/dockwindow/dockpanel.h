@@ -47,7 +47,6 @@ signals:
 
 private:
     DockType type() const override;
-
     DockPanel* m_tabifyPanel = nullptr;
 };
 }
