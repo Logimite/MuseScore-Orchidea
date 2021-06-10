@@ -23,8 +23,10 @@
 #define MU_CLOUD_IUPLOADINGSERVICE_H
 
 #include "modularity/imoduleexport.h"
-#include "notation/inotation.h"
 #include "progress.h"
+
+class QByteArray;
+class QUrl;
 
 namespace mu::cloud {
 class IUploadingService : MODULE_EXPORT_INTERFACE
@@ -34,7 +36,8 @@ class IUploadingService : MODULE_EXPORT_INTERFACE
 public:
     virtual ~IUploadingService() = default;
 
-    virtual framework::ProgressChannel uploadScore(notation::INotation& notation) = 0;
+    virtual framework::ProgressChannel uploadScore(const QByteArray& scoreData, const std::string& title,
+                                                   const QUrl& sourceUrl = QUrl()) = 0;
 };
 }
 
