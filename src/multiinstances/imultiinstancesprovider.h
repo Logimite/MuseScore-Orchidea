@@ -42,7 +42,6 @@ public:
 
     //! NOTE Technical
     virtual const std::string& selfID() const = 0;
-    virtual void ping() = 0;
     virtual std::vector<InstanceMeta> instances() const = 0;
     virtual async::Notification instancesChanged() const = 0;
 };
