@@ -23,7 +23,7 @@
 #ifndef MU_WORKSPACE_IWORKSPACECREATOR_H
 #define MU_WORKSPACE_IWORKSPACECREATOR_H
 
-#include "../iworkspace.h"
+#include "iworkspace.h"
 #include "modularity/imoduleexport.h"
 
 namespace mu::workspace {

@@ -25,12 +25,12 @@
 #include <QJsonValue>
 
 namespace mu::workspace {
-static constexpr std::string_view DEFAULT_WORKSPACE_NAME("Default");
+static const std::string DEFAULT_WORKSPACE_NAME("Default");
 
-enum class Option {
+enum class DataKey {
     Undefined = 0,
     UiSettings,
-    UiState,
+    UiStates,
     UiToolActions,
     Palettes,
 };
