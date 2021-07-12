@@ -40,13 +40,7 @@ public:
     virtual Meta metaInfo() const = 0;
     virtual void setMetaInfo(const Meta& meta) = 0;
 
-    virtual Ret load(const io::path& path, const io::path& stylePath = io::path(), bool forceMode = false) = 0;
-    virtual io::path path() const = 0;
-
-    virtual Ret createNew(const ScoreCreateOptions& scoreInfo) = 0;
     virtual RetVal<bool> created() const = 0;
-
-    virtual Ret save(const io::path& path = io::path(), SaveMode saveMode = SaveMode::Save) = 0;
     virtual ValNt<bool> needSave() const = 0;
 
     virtual ValCh<ExcerptNotationList> excerpts() const = 0;
@@ -54,8 +48,6 @@ public:
 
     virtual INotationPartsPtr parts() const = 0;
     virtual INotationPtr clone() const = 0;
-
-    virtual Ret writeToDevice(io::Device& destinationDevice) = 0;
 };
 
 using IMasterNotationPtr = std::shared_ptr<IMasterNotation>;
