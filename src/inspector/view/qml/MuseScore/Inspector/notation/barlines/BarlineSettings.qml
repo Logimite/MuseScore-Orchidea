@@ -29,13 +29,12 @@ import "../../common"
 PopupViewButton {
     id: root
 
-    property alias barlineSettingsModel: barlinePopup.barlineSettingsModel
-    property alias staffSettingsModel: barlinePopup.staffSettingsModel
+    property alias model: barlinePopup.model
 
     icon: IconCode.SECTION_BREAK
     text: qsTrc("inspector", "Barlines")
 
-    visible: root.barlineSettingsModel ? !root.barlineSettingsModel.isEmpty : false
+    visible: root.model ? !root.model.isEmpty : false
 
     BarlinePopup {
         id: barlinePopup
