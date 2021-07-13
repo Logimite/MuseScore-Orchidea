@@ -25,7 +25,6 @@
 #include "engraving/engravingmodule.h"
 #include "framework/fonts/fontsmodule.h"
 
-#include "instruments/instrumentsmodule.h"
 #include "framework/uicomponents/uicomponentsmodule.h"
 
 #include "libmscore/score.h"
@@ -37,7 +36,6 @@ static mu::testing::SuiteEnvironment engraving_se(
 {
     new mu::fonts::FontsModule(),
     new mu::engraving::EngravingModule(),
-    new mu::instruments::InstrumentsModule(),
     new mu::uicomponents::UiComponentsModule()
 },
     []() {
