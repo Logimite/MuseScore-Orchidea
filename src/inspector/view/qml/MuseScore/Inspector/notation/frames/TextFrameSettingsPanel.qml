@@ -29,6 +29,8 @@ Column {
 
     property QtObject model: null
 
+    objectName: "TextFrameSettings"
+
     spacing: 16
 
     VerticalGapsSection {
