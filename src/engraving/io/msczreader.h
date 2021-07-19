@@ -53,6 +53,7 @@ public:
 
     QByteArray readStyleFile() const;
     QByteArray readScoreFile() const;
+    QByteArray readChordListFile() const;
     QByteArray readThumbnailFile() const;
     QByteArray readImageFile(const QString& fileName) const;
     std::vector<QString> imageFileNames() const;
