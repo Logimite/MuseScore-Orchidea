@@ -45,9 +45,6 @@ private:
     void layoutLinear(bool layoutAll, LayoutContext& lc);
     void resetSystems(bool layoutAll, LayoutContext& lc);
     void collectLinearSystem(LayoutContext& lc);
-    Ms::System* getNextSystem(LayoutContext& lc);
-
-    Ms::System* collectSystem(LayoutContext&);
 
     Ms::Score* m_score = nullptr;
 };
