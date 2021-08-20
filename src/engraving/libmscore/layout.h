@@ -23,24 +23,4 @@
 #ifndef __LAYOUT_H__
 #define __LAYOUT_H__
 
-#include <set>
-#include <QList>
-
-#include "system.h"
-
-namespace Ms {
-class Segment;
-class Page;
-
-//---------------------------------------------------------
-//   VerticalAlignRange
-//---------------------------------------------------------
-
-enum class VerticalAlignRange {
-    SEGMENT, MEASURE, SYSTEM
-};
-
-extern bool notTopBeam(ChordRest* cr);
-extern bool notTopTuplet(ChordRest* cr);
-}     // namespace Ms
 #endif
