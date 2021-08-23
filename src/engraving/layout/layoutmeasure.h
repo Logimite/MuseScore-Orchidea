@@ -26,6 +26,7 @@ namespace Ms {
 class Score;
 class Measure;
 class Fraction;
+class MeasureBase;
 }
 
 namespace mu::engraving {
@@ -40,6 +41,8 @@ public:
 private:
 
     static void createMMRest(Ms::Score* score, Ms::Measure* firstMeasure, Ms::Measure* lastMeasure, const Ms::Fraction& len);
+
+    static int adjustMeasureNo(LayoutContext& lc, Ms::MeasureBase* m);
 };
 }
 
