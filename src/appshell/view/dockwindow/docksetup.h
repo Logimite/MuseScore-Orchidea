@@ -30,8 +30,8 @@ class DockSetup
 {
 public:
     static void registerQmlTypes();
-    static void registerExports();
     static void setup(QQmlEngine* engine);
+    static void onInit();
 };
 }
 
