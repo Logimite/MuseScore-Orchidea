@@ -27,21 +27,23 @@
 
 #include "modularity/ioc.h"
 #include "actions/iactionsdispatcher.h"
-#include "idockwindow.h"
+#include "../idockwindowprovider.h"
 
 namespace mu::dock {
 class DockWindowActionsController : public actions::Actionable
 {
-    INJECT(dock, IDockWindow, window)
+    INJECT(dock, IDockWindowProvider, dockWindowProvider)
     INJECT(dock, actions::IActionsDispatcher, dispatcher)
 
 public:
     void init();
 
 private:
-    void close(const actions::ActionData& args);
+    void setDockOpen(const actions::ActionData& args);
     void toggleOpened(const actions::ActionData& args);
     void toggleFloating(const actions::ActionData& args);
+
+    IDockWindow* window() const;
 };
 }
 
