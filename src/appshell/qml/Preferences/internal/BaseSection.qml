@@ -33,11 +33,11 @@ Column {
     property alias title: titleLabel.text
 
     property int navigationOrderStart: 0
-    property int navigationOrderEnd: 0
     property NavigationPanel navigation: NavigationPanel {
         name: root.title
         direction: NavigationPanel.Vertical
         accessible.name: root.title
+        enabled: root.visible
 
         onActiveChanged: {
             if (active) {
