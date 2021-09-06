@@ -56,7 +56,7 @@ RowLayout {
 
         Layout.preferredWidth: root.buttonWidth
 
-        text: qsTrc("shortcuts", "Define...")
+        text: qsTrc("shortcuts", "Define…")
 
         navigation.name: "DefineShortcutButton"
         navigation.panel: root.navigation
