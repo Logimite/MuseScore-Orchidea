@@ -27,10 +27,8 @@
 using namespace mu::inspector;
 
 VoltaSettingsModel::VoltaSettingsModel(QObject* parent, IElementRepositoryService* repository)
-    : LineSettingsModel(parent, repository)
+    : LineSettingsModel(parent, repository, Ms::ElementType::VOLTA, qtrc("inspector", "Volta"))
 {
-    setTitle(qtrc("inspector", "Volta"));
-    createProperties();
 }
 
 PropertyItem* VoltaSettingsModel::repeatCount() const
@@ -38,17 +36,11 @@ PropertyItem* VoltaSettingsModel::repeatCount() const
     return m_repeatCount;
 }
 
-PropertyItem* VoltaSettingsModel::lineType() const
-{
-    return m_lineType;
-}
-
 void VoltaSettingsModel::createProperties()
 {
     LineSettingsModel::createProperties();
 
     m_repeatCount = buildPropertyItem(Ms::Pid::REPEAT_COUNT);
-    m_lineType = buildPropertyItem(Ms::Pid::END_HOOK_TYPE);
 }
 
 void VoltaSettingsModel::loadProperties()
@@ -56,7 +48,6 @@ void VoltaSettingsModel::loadProperties()
     LineSettingsModel::loadProperties();
 
     loadPropertyItem(m_repeatCount);
-    loadPropertyItem(m_lineType);
 }
 
 void VoltaSettingsModel::resetProperties()
@@ -64,11 +55,4 @@ void VoltaSettingsModel::resetProperties()
     LineSettingsModel::resetProperties();
 
     m_repeatCount->resetToDefault();
-    m_lineType->resetToDefault();
 }
-
-void VoltaSettingsModel::requestElements()
-{
-    m_elementList = m_repository->findElementsByType(Ms::ElementType::VOLTA);
-}
-
