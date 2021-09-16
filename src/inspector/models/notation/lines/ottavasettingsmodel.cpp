@@ -23,7 +23,6 @@
 #include "ottavasettingsmodel.h"
 
 #include "translation.h"
-#include "types/hairpintypes.h"
 
 using namespace mu::inspector;
 
