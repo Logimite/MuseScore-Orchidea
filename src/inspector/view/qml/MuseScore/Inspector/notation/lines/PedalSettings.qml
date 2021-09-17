@@ -44,10 +44,10 @@ Column {
         hookHeight: root.model ? root.model.hookHeight : null
 
         possibleEndHookTypes: [
-            { iconRole: IconCode.LINE_NORMAL, typeRole: PedalTypes.HOOK_TYPE_NONE },
-            { iconRole: IconCode.LINE_WITH_END_HOOK, typeRole: PedalTypes.HOOK_TYPE_RIGHT_ANGLE },
-            { iconRole: IconCode.LINE_WITH_ANGLED_END_HOOK, typeRole: PedalTypes.HOOK_TYPE_ACUTE_ANGLE },
-            { iconRole: IconCode.LINE_PEDAL_STAR_ENDING, typeRole: PedalTypes.HOOK_TYPE_STAR }
+            { iconCode: IconCode.LINE_NORMAL, value: PedalTypes.HOOK_TYPE_NONE },
+            { iconCode: IconCode.LINE_WITH_END_HOOK, value: PedalTypes.HOOK_TYPE_RIGHT_ANGLE },
+            { iconCode: IconCode.LINE_WITH_ANGLED_END_HOOK, value: PedalTypes.HOOK_TYPE_ACUTE_ANGLE },
+            { iconCode: IconCode.LINE_PEDAL_STAR_ENDING, value: PedalTypes.HOOK_TYPE_STAR }
         ]
     }
 
