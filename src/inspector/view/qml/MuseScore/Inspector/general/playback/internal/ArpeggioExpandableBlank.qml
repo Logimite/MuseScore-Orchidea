@@ -19,8 +19,10 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
-import QtQuick 2.9
+import QtQuick 2.15
+
 import MuseScore.UiComponents 1.0
+
 import "../../../common"
 
 ExpandableBlank {
@@ -34,32 +36,20 @@ ExpandableBlank {
 
     width: parent.width
 
-    contentItemComponent: InspectorPropertyView {
+    contentItemComponent: SpinBoxPropertyView {
+        titleText: qsTrc("inspector", "Spread delay")
+        propertyItem: root.model ? root.model.stretch : null
+
         anchors.left: parent.left
         anchors.right: parent.horizontalCenter
         anchors.rightMargin: 2
 
-        navigation.name: "Spread delay Menu"
+        navigation.name: "Spread delay"
         navigation.panel: root.navigation.panel
         navigation.column: root.navigation.column
         navigation.row: root.navigation.row + 1
 
-        titleText: qsTrc("inspector", "Spread delay")
-        propertyItem: root.model ? root.model.stretch : null
-
-        IncrementalPropertyControl {
-            navigation.name: "Stretch Value"
-            navigation.panel: root.navigation.panel
-            navigation.column: root.navigation.column
-            navigation.row: root.navigation.row + 2
-
-            isIndeterminate: root.model ? root.model.stretch.isUndefined : false
-            currentValue: root.model ? root.model.stretch.value : 0
-
-            maxValue: 100
-            minValue: 0
-
-            onValueEdited: { root.model.stretch.value = newValue }
-        }
+        maxValue: 100
+        minValue: 0
     }
 }
