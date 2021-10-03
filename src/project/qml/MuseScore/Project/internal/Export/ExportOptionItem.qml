@@ -27,14 +27,15 @@ import MuseScore.UiComponents 1.0
 RowLayout {
     id: root
 
+    property int labelWidth: 72
     property alias text: label.text
-    property int firstColumnWidth
 
+    width: Math.min(implicitWidth, parent.width)
     spacing: 12
 
     StyledTextLabel {
         id: label
-        Layout.preferredWidth: root.firstColumnWidth
+        Layout.preferredWidth: root.labelWidth
         horizontalAlignment: Text.AlignLeft
     }
 }
