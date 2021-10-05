@@ -35,6 +35,15 @@ struct File {
 };
 
 using Files = std::vector<File>;
+
+struct Script
+{
+    io::path path;
+    QString title;
+    QString description;
+};
+
+using Scripts = std::vector<Script>;
 }
 
 #endif // MU_AUTOBOT_AUTOBOTTYPES_H
