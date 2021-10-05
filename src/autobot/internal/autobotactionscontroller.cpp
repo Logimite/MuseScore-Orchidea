@@ -26,10 +26,12 @@
 using namespace mu::autobot;
 
 static const mu::UriQuery SHOW_BATCHTESTS_URI("musescore://autobot/batchtests?sync=false&modal=false");
+static const mu::UriQuery SHOW_SCRIPTS_URI("musescore://autobot/scripts?sync=false&modal=false");
 
 void AutobotActionsController::init()
 {
     dispatcher()->reg(this, "autobot-show-batchtests", [this]() { openUri(SHOW_BATCHTESTS_URI); });
+    dispatcher()->reg(this, "autobot-show-scripts", [this]() { openUri(SHOW_SCRIPTS_URI); });
 }
 
 void AutobotActionsController::openUri(const mu::UriQuery& uri, bool isSingle)
