@@ -34,6 +34,8 @@ class ScriptApi : public QObject
 {
     Q_OBJECT
     Q_PROPERTY(QJSValue log READ log CONSTANT)
+    Q_PROPERTY(QJSValue autobot READ autobot CONSTANT)
+    Q_PROPERTY(QJSValue dispatcher READ dispatcher CONSTANT)
 
     INJECT(api, IApiRegister, apiRegister)
 
@@ -41,6 +43,8 @@ public:
     ScriptApi(IApiEngine* engine, QObject* parent);
 
     QJSValue log() const { return api("api.log"); }
+    QJSValue autobot() const { return api("api.autobot"); }
+    QJSValue dispatcher() const { return api("api.dispatcher"); }
 
 private:
 

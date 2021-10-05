@@ -21,7 +21,6 @@
  */
 #include "logapi.h"
 
-#define LOG_TAG "Script"
 #include "log.h"
 
 using namespace mu::api;
@@ -33,22 +32,22 @@ LogApi::LogApi(IApiEngine* e)
 
 void LogApi::error(const QString& message)
 {
-    LOGE() << message;
+    error("Script", message);
 }
 
 void LogApi::warn(const QString& message)
 {
-    LOGW() << message;
+    warn("Script", message);
 }
 
 void LogApi::info(const QString& message)
 {
-    LOGI() << message;
+    info("Script", message);
 }
 
 void LogApi::debug(const QString& message)
 {
-    LOGD() << message;
+    debug("Script", message);
 }
 
 void LogApi::error(const QString& tag, const QString& message)
