@@ -33,7 +33,7 @@ public:
     ApiRegister() = default;
 
     void regApiCreator(const std::string& module, const std::string& api, ICreator* c) override;
-    QJSValue createApi(const std::string& api, IApiEngine* e) const override;
+    ApiObject* createApi(const std::string& api, IApiEngine* e) const override;
 
 private:
     struct ApiCreator {
