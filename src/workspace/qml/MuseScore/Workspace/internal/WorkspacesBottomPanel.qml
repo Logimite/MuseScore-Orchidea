@@ -42,7 +42,7 @@ Row {
     FlatButton {
         text: qsTrc("global", "Cancel")
 
-        navigation.name: "Cancel"
+        navigation.name: "CancelButton"
         navigation.panel: root.navigationPanel
         navigation.column: 2
 
@@ -56,7 +56,7 @@ Row {
 
         text: qsTrc("global", "Select")
 
-        navigation.name: "Ыудусе"
+        navigation.name: "SelectButton"
         navigation.panel: root.navigationPanel
         navigation.column: 1
 
