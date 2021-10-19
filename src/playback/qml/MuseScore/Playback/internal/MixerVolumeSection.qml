@@ -21,6 +21,7 @@
  */
 
 import QtQuick 2.15
+
 import MuseScore.Ui 1.0
 import MuseScore.UiComponents 1.0
 import MuseScore.Audio 1.0
@@ -31,105 +32,31 @@ MixerPanelSection {
     headerTitle: qsTrc("playback", "Volume")
 
     Item {
-        height: contentColumn.implicitHeight
+        height: childrenRect.height
         width: root.delegateDefaultWidth
 
-        Column {
-            id: contentColumn
+        TextInputField {
+            id: volumeTextInputField
 
             anchors.horizontalCenter: parent.horizontalCenter
 
-            width: parent.width
+            height: 24
+            width: 46
 
-            spacing: 4
+            textHorizontalAlignment: Qt.AlignHCenter
 
-            TextInputField {
-                id: volumeTextInputField
-
-                anchors.horizontalCenter: parent.horizontalCenter
-
-                height: 24
-                width: 46
-
-                textHorizontalAlignment: Qt.AlignHCenter
-
-                validator: DoubleInputValidator {
-                    id: doubleInputValidator
-                    top: 12.0
-                    bottom: -60.0
-                    decimal: 1
-                }
-
-                currentText: Math.round(item.volumeLevel * 10) / 10
-
-                onCurrentTextEdited: {
-                    if (item.volumeLevel !== Number(newTextValue)) {
-                        item.volumeLevel = Number(newTextValue)
-                    }
-                }
+            validator: DoubleInputValidator {
+                id: doubleInputValidator
+                top: 12.0
+                bottom: -60.0
+                decimal: 1
             }
 
-            Row {
-                anchors.horizontalCenter: parent.horizontalCenter
-                width: parent.width
+            currentText: Math.round(item.volumeLevel * 10) / 10
 
-                spacing: 8
-
-                VolumeSlider {
-                    volumeLevel: item.volumeLevel
-
-                    onVolumeLevelMoved: {
-                        item.volumeLevel = Math.round(level * 10) / 10
-                    }
-                }
-
-                Row {
-                    anchors.verticalCenter: parent.verticalCenter
-
-                    spacing: 2
-
-                    VolumePressureMeter {
-                        id: leftPressure
-                        currentVolumePressure: item.leftChannelPressure
-                    }
-
-                    VolumePressureMeter {
-                        id: rightPressure
-                        currentVolumePressure: item.rightChannelPressure
-                        showRuler: true
-                    }
-                }
-            }
-
-            Row {
-                anchors.horizontalCenter: parent.horizontalCenter
-
-                spacing: 6
-
-                FlatToggleButton {
-                    id: muteButton
-
-                    height: 20
-                    width: 20
-
-                    icon: IconCode.MUTE
-                    checked: item.muted
-                    onToggled: {
-                        item.muted = !item.muted
-                    }
-                }
-
-                FlatToggleButton {
-                    id: soloButton
-
-                    height: 20
-                    width: 20
-
-                    icon: IconCode.SOLO
-                    checked: item.solo
-                    onToggled: {
-                        item.solo = !item.solo
-                    }
+            onCurrentTextEdited: {
+                if (item.volumeLevel !== Number(newTextValue)) {
+                    item.volumeLevel = Number(newTextValue)
                 }
             }
         }
