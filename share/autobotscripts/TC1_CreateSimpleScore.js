@@ -35,6 +35,9 @@ function main()
             {name: "Select Instruments", func: function() {
                 NewScore.сhooseFluteAndPiano()
             }},
+            {name: "Create score", func: function() {
+                NewScore.done()
+            }},
             {name: "Turn on note input", func: function() {
                 NoteInput.chooseDefaultMode()
                 NoteInput.chooseNoteDuration("pad-note-8")
