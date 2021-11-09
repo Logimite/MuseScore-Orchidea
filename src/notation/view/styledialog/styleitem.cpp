@@ -33,24 +33,22 @@ QVariant StyleItem::value() const
     return m_value;
 }
 
-void StyleItem::setValue(const QVariant& value)
+bool StyleItem::setValue(const QVariant& value)
 {
     if (value == m_value) {
-        return;
+        return false;
     }
 
     m_value = value;
     emit valueChanged();
+    return true;
 }
 
 void StyleItem::modifyValue(const QVariant& value)
 {
-    if (value == m_value) {
-        return;
+    if (setValue(value)) {
+        emit valueModified(value);
     }
-
-    m_value = value;
-    emit valueModified(value);
 }
 
 QVariant StyleItem::defaultValue() const
