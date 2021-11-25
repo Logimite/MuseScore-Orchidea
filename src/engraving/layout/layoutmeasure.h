@@ -27,7 +27,6 @@
 namespace Ms {
 class Score;
 class Measure;
-class Fraction;
 class MeasureBase;
 }
 
