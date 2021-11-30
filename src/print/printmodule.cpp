@@ -23,6 +23,8 @@
 
 #include "modularity/ioc.h"
 
+#include "internal/printprovider.h"
+
 using namespace mu::print;
 using namespace mu::modularity;
 
@@ -33,5 +35,5 @@ std::string PrintModule::moduleName() const
 
 void PrintModule::registerExports()
 {
-    // modularity::ioc()->registerExport<IGlobalContext>(moduleName(), s_globalContext);
+    ioc()->registerExport<IPrintProvider>(moduleName(), new PrintProvider());
 }
