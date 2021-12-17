@@ -34,6 +34,7 @@ class IProjectFilesController : MODULE_EXPORT_INTERFACE
 public:
     virtual ~IProjectFilesController() = default;
 
+    virtual bool isFileSupported(const io::path& path) const = 0;
     virtual Ret openProject(const io::path& path) = 0;
     virtual bool closeOpenedProject(bool quitApp = false) = 0;
     virtual bool isProjectOpened(const io::path& path) const = 0;
