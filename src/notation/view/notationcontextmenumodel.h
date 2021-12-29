@@ -47,6 +47,7 @@ private:
     ui::MenuItemList staffTextItems() const;
     ui::MenuItemList systemTextItems() const;
     ui::MenuItemList timeSignatureItems() const;
+    ui::MenuItemList harmonyItems() const;
     ui::MenuItemList selectItems() const;
     ui::MenuItemList elementItems() const;
 
