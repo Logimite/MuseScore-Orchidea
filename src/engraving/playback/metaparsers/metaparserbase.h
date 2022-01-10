@@ -37,13 +37,19 @@ template<class T>
 class MetaParserBase
 {
 public:
-    static void parse(const Ms::EngravingItem* item, const PlaybackContext& context, mpe::ArticulationMetaMap& result)
+    static void parse(const Ms::EngravingItem* item, const PlaybackContext& context, mpe::ArticulationMap& result)
     {
         IF_ASSERT_FAILED(item) {
             return;
         }
 
         T::doParse(item, context, result);
+    }
+
+protected:
+    static void appendArticulationData(mpe::ArticulationMeta&& meta, mpe::ArticulationMap& result)
+    {
+        result.emplace(meta.type, mpe::ArticulationAppliedData(std::forward<mpe::ArticulationMeta>(meta), 0, mpe::HUNDRED_PERCENT));
     }
 };
 }
