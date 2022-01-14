@@ -24,18 +24,23 @@
 
 #include "istartupscenario.h"
 
+#include "async/asyncable.h"
+
 #include "modularity/ioc.h"
 #include "iinteractive.h"
-#include "iappshellconfiguration.h"
 #include "actions/iactionsdispatcher.h"
-#include "async/asyncable.h"
+#include "multiinstances/imultiinstancesprovider.h"
+#include "iappshellconfiguration.h"
+#include "isessionsmanager.h"
 
 namespace mu::appshell {
 class StartupScenario : public IStartupScenario, public async::Asyncable
 {
-    INJECT(appshell, IAppShellConfiguration, configuration)
     INJECT(appshell, framework::IInteractive, interactive)
     INJECT(appshell, actions::IActionsDispatcher, dispatcher)
+    INJECT(appshell, mi::IMultiInstancesProvider, multiInstancesProvider)
+    INJECT(appshell, IAppShellConfiguration, configuration)
+    INJECT(appshell, ISessionsManager, sessionsManager)
 
 public:
 
@@ -52,6 +57,8 @@ private:
     Uri startupPageUri(StartupModeType modeType) const;
 
     void openScore(const io::path& path);
+
+    void restoreLastSession();
 
     QString m_modeTypeStr;
     io::path m_startupScorePath;
