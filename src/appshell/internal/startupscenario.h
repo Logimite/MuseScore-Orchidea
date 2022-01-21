@@ -24,36 +24,46 @@
 
 #include "istartupscenario.h"
 
+#include "async/asyncable.h"
+
 #include "modularity/ioc.h"
 #include "iinteractive.h"
-#include "iappshellconfiguration.h"
 #include "actions/iactionsdispatcher.h"
-#include "async/asyncable.h"
+#include "multiinstances/imultiinstancesprovider.h"
+#include "iappshellconfiguration.h"
+#include "isessionsmanager.h"
+#include "project/iprojectautosaver.h"
 
 namespace mu::appshell {
 class StartupScenario : public IStartupScenario, public async::Asyncable
 {
-    INJECT(appshell, IAppShellConfiguration, configuration)
     INJECT(appshell, framework::IInteractive, interactive)
     INJECT(appshell, actions::IActionsDispatcher, dispatcher)
+    INJECT(appshell, mi::IMultiInstancesProvider, multiInstancesProvider)
+    INJECT(appshell, IAppShellConfiguration, configuration)
+    INJECT(appshell, ISessionsManager, sessionsManager)
+    INJECT(appshell, project::IProjectAutoSaver, projectAutoSaver)
 
 public:
 
-    void setSessionType(const QString& sessionType) override;
+    void setModeType(const QString& modeType) override;
     void setStartupScorePath(const io::path& path) override;
 
     void run() override;
     bool startupCompleted() const override;
 
 private:
-    void onStartupPageOpened(StartupSessionType sessionType);
+    void onStartupPageOpened(StartupModeType modeType);
 
-    StartupSessionType resolveStartupSessionType() const;
-    Uri startupPageUri(StartupSessionType sessionType) const;
+    StartupModeType resolveStartupModeType() const;
+    Uri startupPageUri(StartupModeType modeType) const;
 
     void openScore(const io::path& path);
 
-    QString m_sessionType;
+    void restoreLastSession();
+    void removeProjectsUnsavedChanges(const io::paths& projectsPaths);
+
+    QString m_modeTypeStr;
     io::path m_startupScorePath;
     bool m_startupCompleted = false;
 };
