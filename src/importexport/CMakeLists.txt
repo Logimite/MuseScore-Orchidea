@@ -28,6 +28,7 @@ add_subdirectory(musicxml)
 add_subdirectory(ove)
 add_subdirectory(audioexport)
 add_subdirectory(imagesexport)
+add_subdirectory(videoexport)
 
 # We have two implementations for importing `gp` files
 # Old and new
