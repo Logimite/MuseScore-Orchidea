@@ -56,7 +56,7 @@
       </measure>
     <measure number="2">
       <barline location="left">
-        <ending number="1" type="start"/>
+        <ending number="1" type="start">1</ending>
         </barline>
       <note>
         <pitch>
@@ -75,7 +75,7 @@
       </measure>
     <measure number="3">
       <barline location="left">
-        <ending number="2" type="start"/>
+        <ending number="2" type="start">2</ending>
         </barline>
       <note>
         <pitch>
@@ -115,7 +115,7 @@
       </measure>
     <measure number="6">
       <barline location="left">
-        <ending number="1" type="start"/>
+        <ending number="1" type="start">1</ending>
         </barline>
       <note>
         <pitch>
@@ -145,7 +145,7 @@
       </measure>
     <measure number="8">
       <barline location="left">
-        <ending number="2" type="start"/>
+        <ending number="2" type="start">2</ending>
         </barline>
       <note>
         <pitch>
