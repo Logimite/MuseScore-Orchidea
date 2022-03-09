@@ -44,19 +44,13 @@ Column {
         directionSection.focusOnFirst()
     }
 
-    FlatRadioButtonGroupPropertyView {
+    DirectionSection {
         id: directionSection
-        titleText: qsTrc("inspector", "Direction")
+
         propertyItem: root.model ? root.model.direction : null
 
         navigationPanel: root.navigationPanel
         navigationRowStart: root.navigationRowStart + 1
-
-        model: [
-            { text: qsTrc("inspector", "Auto"), value: ArticulationTypes.AUTO, title: qsTrc("inspector", "Auto") },
-            { iconCode: IconCode.ARROW_DOWN, value: ArticulationTypes.DOWN, title: qsTrc("inspector", "Down") },
-            { iconCode: IconCode.ARROW_UP, value: ArticulationTypes.UP, title: qsTrc("inspector", "Up") }
-        ]
     }
 
     DropdownPropertyView {
