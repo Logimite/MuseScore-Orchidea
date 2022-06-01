@@ -23,7 +23,7 @@
 #ifndef __WHAMMYBAR_H__
 #define __WHAMMYBAR_H__
 
-#include "textlinebase.h"
+#include "chordtextlinebase.h"
 
 namespace Ms {
 class WhammyBar;
@@ -50,17 +50,13 @@ public:
 //   @@ WhammyBar
 //---------------------------------------------------------
 
-class WhammyBar final : public TextLineBase
+class WhammyBar final : public ChordTextLineBase
 {
-protected:
-    mu::PointF linePos(Grip, System**) const override;
-
 public:
     WhammyBar(EngravingItem* parent);
 
     WhammyBar* clone() const override { return new WhammyBar(*this); }
 
-    void read(XmlReader&) override;
     LineSegment* createLineSegment(System* parent) override;
 
     mu::engraving::PropertyValue propertyDefault(Pid propertyId) const override;
