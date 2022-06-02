@@ -27,8 +27,8 @@ MuseScore {
     menuPath: "Plugins.Playback.Modal_Tuning"
     description: "Apply various temperaments and tunings"
     pluginType: "dialog"
-    width: 730
-    height: 730
+    width: 860
+    height: 722
 
     property var offsetTextWidth: 40;
     property var offsetLabelAlignment: 0x02 | 0x40;
@@ -210,7 +210,7 @@ MuseScore {
     onRun: {
         if (!curScore) {
             error("No score open.\nThis plugin requires an open score to run.\n")
-            Qt.quit()
+            quit()
         }
     }
 
@@ -819,7 +819,7 @@ MuseScore {
     }
 
     Rectangle {
-        color: "lightgrey"
+        color: "transparent"
         anchors.fill: parent
  
         GridLayout {
@@ -1400,7 +1400,7 @@ MuseScore {
                                 if (modified) {
                                     quitDialog.open()
                                 } else {
-                                    Qt.quit()
+                                    quit()
                                 }
                             }
                         }
@@ -1412,7 +1412,7 @@ MuseScore {
                             if (modified) {
                                 quitDialog.open()
                             } else {
-                                Qt.quit()
+                                quit()
                             }
                         }
                     }
@@ -1442,7 +1442,7 @@ MuseScore {
         detailedText: "It looks like you have made customisations to this tuning, you could save them to a file before quitting if you like."
         standardButtons: StandardButton.Ok | StandardButton.Cancel
         onAccepted: {
-            Qt.quit()
+            quit()
         }
         onRejected: {
             quitDialog.close()
