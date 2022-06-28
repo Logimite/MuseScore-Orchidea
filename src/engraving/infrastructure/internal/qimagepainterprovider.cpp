@@ -22,6 +22,8 @@
 
 #include "qimagepainterprovider.h"
 
+#include "log.h"
+
 namespace mu::draw {
 QImagePainterProvider::QImagePainterProvider(std::shared_ptr<Pixmap> px)
     : QPainterProvider(new QPainter()), m_px(px)
@@ -37,7 +39,7 @@ QImagePainterProvider::~QImagePainterProvider()
 
 bool QImagePainterProvider::endTarget(bool endDraw)
 {
-    Q_UNUSED(endDraw)
+    UNUSED(endDraw)
     * m_px = Pixmap::fromQPixmap(QPixmap::fromImage(m_image));
     return true;
 }
