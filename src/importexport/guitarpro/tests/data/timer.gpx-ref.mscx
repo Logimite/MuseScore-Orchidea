@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<museScore version="3.00">
+<museScore version="4.00">
   <Score>
     <LayerTag id="0" tag="default"></LayerTag>
     <currentLayer>0</currentLayer>
     <Division>480</Division>
-    <Style>
-      <Spatium>1.76389</Spatium>
-      </Style>
     <showInvisible>1</showInvisible>
     <showUnprintable>1</showUnprintable>
     <showFrames>1</showFrames>
@@ -22,27 +19,22 @@
     <metaTag name="translator"></metaTag>
     <metaTag name="workNumber"></metaTag>
     <metaTag name="workTitle"></metaTag>
-    <Part>
+    <Part id="1">
       <Staff id="1">
         <StaffType group="pitched">
+          <name>stdNormal</name>
           </StaffType>
         </Staff>
-      <trackName>S-Gt</trackName>
+      <trackName>Steel Guitar</trackName>
       <Instrument>
-        <longName>Guitar</longName>
-        <shortName>Guit.</shortName>
-        <trackName>Acoustic Guitar (Treble Clef)</trackName>
-        <minPitchP>40</minPitchP>
-        <maxPitchP>84</maxPitchP>
-        <minPitchA>40</minPitchA>
-        <maxPitchA>83</maxPitchA>
+        <longName>Steel Guitar</longName>
+        <shortName>S-Gt</shortName>
+        <trackName></trackName>
         <transposeDiatonic>-7</transposeDiatonic>
         <transposeChromatic>-12</transposeChromatic>
-        <instrumentId>pluck.guitar.acoustic</instrumentId>
-        <concertClef>G8vb</concertClef>
-        <transposingClef>G</transposingClef>
+        <singleNoteDynamics>0</singleNoteDynamics>
         <StringData>
-          <frets>21</frets>
+          <frets>24</frets>
           <string>52</string>
           <string>57</string>
           <string>62</string>
@@ -50,1317 +42,37 @@
           <string>71</string>
           <string>76</string>
           </StringData>
-        <Articulation>
-          <velocity>100</velocity>
-          <gateTime>100</gateTime>
-          </Articulation>
-        <Articulation name="staccatissimo">
-          <velocity>100</velocity>
-          <gateTime>33</gateTime>
-          </Articulation>
-        <Articulation name="staccato">
-          <velocity>100</velocity>
-          <gateTime>50</gateTime>
-          </Articulation>
-        <Articulation name="portato">
-          <velocity>100</velocity>
-          <gateTime>67</gateTime>
-          </Articulation>
-        <Articulation name="tenuto">
-          <velocity>100</velocity>
-          <gateTime>100</gateTime>
-          </Articulation>
-        <Articulation name="marcato">
-          <velocity>120</velocity>
-          <gateTime>67</gateTime>
-          </Articulation>
-        <Articulation name="sforzato">
-          <velocity>120</velocity>
-          <gateTime>100</gateTime>
-          </Articulation>
         <Channel>
           <program value="25"/>
+          <controller ctrl="7" value="101"/>
           </Channel>
         </Instrument>
       </Part>
     <Staff id="1">
-      <VBox>
-        <height>10</height>
-        <lid>0</lid>
-        </VBox>
-      <Measure number="1">
-        <Clef>
-          <concertClefType>G</concertClefType>
-          <transposingClefType>G</transposingClefType>
-          <lid>1</lid>
-          </Clef>
-        <KeySig>
-          <lid>2</lid>
-          <accidental>0</accidental>
-          </KeySig>
-        <TimeSig>
-          <lid>3</lid>
-          <sigN>4</sigN>
-          <sigD>4</sigD>
-          </TimeSig>
-        <Dynamic>
-          <subtype>mf</subtype>
-          <velocity>80</velocity>
-          <lid>4</lid>
-          </Dynamic>
-        <Tempo>
-          <tempo>2</tempo>
-          <lid>5</lid>
-          <text><sym>metNoteQuarterUp</sym> = 120</text>
-          </Tempo>
-        <Chord>
-          <lid>6</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>7</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>8</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>9</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>10</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>11</lid>
-            <Text>
-              <lid>12</lid>
-              <align>center,center</align>
-              <text>0:01</text>
-              </Text>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>13</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="2">
-        <Rest>
-          <lid>15</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="3">
-        <Rest>
-          <lid>17</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="4">
-        <Rest>
-          <lid>19</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="5">
-        <Chord>
-          <lid>21</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>22</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>23</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>24</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>25</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>26</lid>
-            <Text>
-              <lid>27</lid>
-              <align>center,center</align>
-              <text>0:09</text>
-              </Text>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>28</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>29</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="6">
-        <Chord>
-          <lid>31</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>32</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>33</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>34</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>35</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>36</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>37</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="7">
-        <Rest>
-          <lid>39</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="8">
-        <Rest>
-          <lid>41</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="9">
-        <Rest>
-          <lid>43</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="10">
-        <Chord>
-          <lid>45</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>46</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>47</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>48</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>49</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>50</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>51</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>52</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="11">
-        <Chord>
-          <lid>54</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>55</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>56</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>57</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>58</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>59</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>60</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="12">
-        <Rest>
-          <lid>62</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="13">
-        <Rest>
-          <lid>64</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="14">
-        <Rest>
-          <lid>66</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="15">
-        <Chord>
-          <lid>68</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>69</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>70</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>71</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>72</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>73</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>74</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>75</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="16">
-        <Chord>
-          <lid>77</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>78</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>79</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>80</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>81</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>82</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>83</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="17">
-        <Rest>
-          <lid>85</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="18">
-        <Rest>
-          <lid>87</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="19">
-        <Rest>
-          <lid>89</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="20">
-        <Chord>
-          <lid>91</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>92</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>93</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>94</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>95</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>96</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>97</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>98</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="21">
-        <Chord>
-          <lid>100</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>101</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>102</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>103</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>104</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>105</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>106</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="22">
-        <Rest>
-          <lid>108</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="23">
-        <Rest>
-          <lid>110</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="24">
-        <Rest>
-          <lid>112</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="25">
-        <Chord>
-          <lid>114</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>115</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>116</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>117</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>118</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>119</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>120</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>121</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="26">
-        <Chord>
-          <lid>123</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>124</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>125</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>126</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>127</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>128</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>129</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="27">
-        <Rest>
-          <lid>131</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="28">
-        <Rest>
-          <lid>133</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="29">
-        <Rest>
-          <lid>135</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="30">
-        <Chord>
-          <lid>137</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>138</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>139</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>140</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>141</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>142</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>143</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>144</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="31">
-        <Chord>
-          <lid>146</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>147</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>148</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>149</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>150</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>151</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>152</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="32">
-        <Rest>
-          <lid>154</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="33">
-        <Rest>
-          <lid>156</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="34">
-        <Rest>
-          <lid>158</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="35">
-        <Chord>
-          <lid>160</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>161</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>162</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>163</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>164</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>165</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>166</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>167</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="36" len="3/4">
-        <Chord>
-          <lid>169</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>170</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>171</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>172</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>173</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>174</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="37">
-        <Chord>
-          <lid>176</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>177</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>178</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>179</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>180</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>181</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>182</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="38">
-        <Rest>
-          <lid>184</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="39">
-        <Rest>
-          <lid>186</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="40">
-        <Rest>
-          <lid>188</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="41">
-        <Chord>
-          <lid>190</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>191</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>192</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>193</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>194</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>195</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>196</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>197</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="42">
-        <Chord>
-          <lid>199</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>200</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>201</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>202</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>203</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>204</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>205</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="43">
-        <Rest>
-          <lid>207</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="44">
-        <Rest>
-          <lid>209</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="45">
-        <Rest>
-          <lid>211</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="46">
-        <Chord>
-          <lid>213</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>214</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>215</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>216</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>217</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>218</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>219</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>220</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      <Measure number="47">
-        <Chord>
-          <lid>222</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>223</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>224</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>225</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>226</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>227</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>5</fret>
-            <string>2</string>
-            </Note>
-          </Chord>
-        <Rest>
-          <lid>228</lid>
-          <durationType>quarter</durationType>
-          </Rest>
-        </Measure>
-      <Measure number="48">
-        <Rest>
-          <lid>230</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="49">
-        <Rest>
-          <lid>232</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="50">
-        <Rest>
-          <lid>234</lid>
-          <durationType>measure</durationType>
-          <duration>4/4</duration>
-          </Rest>
-        </Measure>
-      <Measure number="51">
-        <Chord>
-          <lid>236</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>237</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>238</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>239</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>240</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>241</lid>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        <Chord>
-          <lid>242</lid>
-          <durationType>quarter</durationType>
-          <Note>
-            <lid>243</lid>
-            <Text>
-              <lid>244</lid>
-              <align>center,center</align>
-              <text>1:42</text>
-              </Text>
-            <pitch>60</pitch>
-            <tpc>14</tpc>
-            <fret>15</fret>
-            <string>4</string>
-            </Note>
-          </Chord>
-        </Measure>
-      </Staff>
-    <Score>
-      <LayerTag id="0" tag="default"></LayerTag>
-      <currentLayer>0</currentLayer>
-      <Division>480</Division>
-      <Style>
-        <createMultiMeasureRests>1</createMultiMeasureRests>
-        <Spatium>1.76389</Spatium>
-        </Style>
-      <showInvisible>1</showInvisible>
-      <showUnprintable>1</showUnprintable>
-      <showFrames>1</showFrames>
-      <showMargins>0</showMargins>
-      <Part>
-        <Staff id="1">
-          <linkedTo>1</linkedTo>
-          <StaffType group="pitched">
-            </StaffType>
-          <bracket type="0" span="2" col="0"/>
-          </Staff>
-        <Staff id="2">
-          <linkedTo>1</linkedTo>
-          <StaffType group="tablature">
-            <name>tab6StrCommon</name>
-            <lines>6</lines>
-            <lineDistance>1.5</lineDistance>
-            <timesig>0</timesig>
-            <durations>0</durations>
-            <durationFontName>MuseScore Tab Modern</durationFontName>
-            <durationFontSize>15</durationFontSize>
-            <durationFontY>0</durationFontY>
-            <fretFontName>MuseScore Tab Serif</fretFontName>
-            <fretFontSize>9</fretFontSize>
-            <fretFontY>0</fretFontY>
-            <linesThrough>0</linesThrough>
-            <minimStyle>1</minimStyle>
-            <onLines>1</onLines>
-            <showRests>0</showRests>
-            <stemsDown>1</stemsDown>
-            <stemsThrough>0</stemsThrough>
-            <upsideDown>0</upsideDown>
-            <useNumbers>1</useNumbers>
-            </StaffType>
-          </Staff>
-        <trackName></trackName>
-        <Instrument>
-          <longName>Guitar</longName>
-          <shortName>Guit.</shortName>
-          <trackName>Acoustic Guitar (Treble Clef)</trackName>
-          <minPitchP>40</minPitchP>
-          <maxPitchP>84</maxPitchP>
-          <minPitchA>40</minPitchA>
-          <maxPitchA>83</maxPitchA>
-          <transposeDiatonic>-7</transposeDiatonic>
-          <transposeChromatic>-12</transposeChromatic>
-          <instrumentId>pluck.guitar.acoustic</instrumentId>
-          <concertClef>G8vb</concertClef>
-          <transposingClef>G</transposingClef>
-          <StringData>
-            <frets>21</frets>
-            <string>52</string>
-            <string>57</string>
-            <string>62</string>
-            <string>67</string>
-            <string>71</string>
-            <string>76</string>
-            </StringData>
-          <Articulation>
-            <velocity>100</velocity>
-            <gateTime>100</gateTime>
-            </Articulation>
-          <Articulation name="staccatissimo">
-            <velocity>100</velocity>
-            <gateTime>33</gateTime>
-            </Articulation>
-          <Articulation name="staccato">
-            <velocity>100</velocity>
-            <gateTime>50</gateTime>
-            </Articulation>
-          <Articulation name="portato">
-            <velocity>100</velocity>
-            <gateTime>67</gateTime>
-            </Articulation>
-          <Articulation name="tenuto">
-            <velocity>100</velocity>
-            <gateTime>100</gateTime>
-            </Articulation>
-          <Articulation name="marcato">
-            <velocity>120</velocity>
-            <gateTime>67</gateTime>
-            </Articulation>
-          <Articulation name="sforzato">
-            <velocity>120</velocity>
-            <gateTime>100</gateTime>
-            </Articulation>
-          <Channel>
-            <program value="25"/>
-            </Channel>
-          </Instrument>
-        </Part>
-      <Staff id="1">
-        <VBox>
-          <height>10</height>
-          <lid>0</lid>
-          <Text>
-            <style>instrument_excerpt</style>
-            <text>Guitar</text>
-            </Text>
-          </VBox>
-        <Measure number="1">
+      <Measure>
+        <voice>
           <Clef>
             <concertClefType>G</concertClefType>
             <transposingClefType>G</transposingClefType>
-            <lid>1</lid>
             </Clef>
           <KeySig>
-            <lid>2</lid>
             <accidental>0</accidental>
             </KeySig>
           <TimeSig>
-            <lid>3</lid>
             <sigN>4</sigN>
             <sigD>4</sigD>
             </TimeSig>
           <Dynamic>
             <subtype>mf</subtype>
             <velocity>80</velocity>
-            <lid>4</lid>
             </Dynamic>
           <Tempo>
             <tempo>2</tempo>
-            <lid>5</lid>
             <text><sym>metNoteQuarterUp</sym> = 120</text>
             </Tempo>
           <Chord>
-            <lid>6</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>7</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1368,26 +80,20 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>8</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>9</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
               <string>2</string>
               </Note>
             </Chord>
+          <Text>
+            <text>0:01</text>
+            </Text>
           <Chord>
-            <lid>10</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>11</lid>
-              <Text>
-                <lid>12</lid>
-                <align>center,center</align>
-                <text>0:01</text>
-                </Text>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1395,44 +101,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>13</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="2">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>15</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="2" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="3">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>17</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="4">
-          <Rest>
-            <lid>19</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="5">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>21</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>22</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1440,10 +138,20 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>23</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>24</lid>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>15</fret>
+              <string>4</string>
+              </Note>
+            </Chord>
+          <Text>
+            <text>0:09</text>
+            </Text>
+          <Chord>
+            <durationType>quarter</durationType>
+            <Note>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1451,39 +159,21 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>25</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>26</lid>
-              <Text>
-                <lid>27</lid>
-                <align>center,center</align>
-                <text>0:09</text>
-                </Text>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>28</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>29</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="6">
-          <Chord>
-            <lid>31</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>32</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1491,10 +181,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>33</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>34</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1502,10 +190,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>35</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>36</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1513,44 +199,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>37</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="7">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>39</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="7" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="8">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>41</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="9">
-          <Rest>
-            <lid>43</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="10">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>45</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>46</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1558,10 +236,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>47</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>48</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1569,10 +245,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>49</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>50</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1580,23 +254,21 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>51</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>52</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
-          </Measure>
-        <Measure number="11">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>54</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>55</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1604,10 +276,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>56</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>57</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1615,10 +285,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>58</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>59</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1626,44 +294,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>60</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="12">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>62</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="12" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="13">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>64</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="14">
-          <Rest>
-            <lid>66</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="15">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>68</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>69</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1671,10 +331,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>70</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>71</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1682,10 +340,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>72</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>73</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1693,23 +349,21 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>74</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>75</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
-          </Measure>
-        <Measure number="16">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>77</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>78</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1717,10 +371,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>79</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>80</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1728,10 +380,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>81</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>82</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1739,44 +389,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>83</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="17">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>85</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="17" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="18">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>87</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="19">
-          <Rest>
-            <lid>89</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="20">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>91</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>92</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1784,10 +426,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>93</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>94</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1795,10 +435,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>95</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>96</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1806,23 +444,21 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>97</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>98</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
-          </Measure>
-        <Measure number="21">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>100</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>101</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1830,10 +466,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>102</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>103</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1841,10 +475,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>104</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>105</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1852,44 +484,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>106</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="22">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>108</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="22" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="23">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>110</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="24">
-          <Rest>
-            <lid>112</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="25">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>114</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>115</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1897,10 +521,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>116</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>117</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1908,10 +530,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>118</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>119</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -1919,23 +539,21 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>120</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>121</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
-          </Measure>
-        <Measure number="26">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>123</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>124</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1943,10 +561,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>125</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>126</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1954,10 +570,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>127</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>128</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -1965,44 +579,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>129</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="27">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>131</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="27" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="28">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>133</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="29">
-          <Rest>
-            <lid>135</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="30">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>137</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>138</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2010,10 +616,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>139</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>140</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2021,10 +625,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>141</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>142</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2032,23 +634,21 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>143</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>144</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
-          </Measure>
-        <Measure number="31">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>146</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>147</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2056,10 +656,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>148</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>149</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2067,10 +665,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>150</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>151</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2078,125 +674,110 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>152</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="32">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>154</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="32" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="33">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>156</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="34">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <durationType>quarter</durationType>
+            <Note>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>15</fret>
+              <string>4</string>
+              </Note>
+            </Chord>
+          <Chord>
+            <durationType>quarter</durationType>
+            <Note>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>15</fret>
+              <string>4</string>
+              </Note>
+            </Chord>
+          <Chord>
+            <durationType>quarter</durationType>
+            <Note>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>15</fret>
+              <string>4</string>
+              </Note>
+            </Chord>
+          <Chord>
+            <durationType>quarter</durationType>
+            <Note>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>15</fret>
+              <string>4</string>
+              </Note>
+            </Chord>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
+          <Chord>
+            <durationType>quarter</durationType>
+            <Note>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>15</fret>
+              <string>4</string>
+              </Note>
+            </Chord>
+          <Chord>
+            <durationType>quarter</durationType>
+            <Note>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>15</fret>
+              <string>4</string>
+              </Note>
+            </Chord>
+          <Chord>
+            <durationType>quarter</durationType>
+            <Note>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>15</fret>
+              <string>4</string>
+              </Note>
+            </Chord>
           <Rest>
-            <lid>158</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="35">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>160</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>161</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>162</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>163</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>164</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>165</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>166</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>167</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="36" len="3/4">
-          <Chord>
-            <lid>169</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>170</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>171</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>172</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>173</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>174</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="37">
-          <Chord>
-            <lid>176</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>177</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2204,10 +785,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>178</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>179</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2215,10 +794,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>180</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>181</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2226,44 +803,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>182</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="38">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>184</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="38" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="39">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>186</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="40">
-          <Rest>
-            <lid>188</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="41">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>190</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>191</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2271,10 +840,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>192</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>193</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2282,10 +849,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>194</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>195</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2293,23 +858,21 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>196</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>197</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
-          </Measure>
-        <Measure number="42">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>199</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>200</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2317,10 +880,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>201</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>202</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2328,10 +889,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>203</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>204</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2339,44 +898,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>205</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="43">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>207</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="43" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="44">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>209</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="45">
-          <Rest>
-            <lid>211</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="46">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>213</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>214</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2384,10 +935,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>215</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>216</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2395,10 +944,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>217</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>218</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2406,23 +953,21 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>219</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>220</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
-          </Measure>
-        <Measure number="47">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>222</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>223</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2430,10 +975,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>224</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>225</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2441,10 +984,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>226</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>227</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>5</fret>
@@ -2452,44 +993,36 @@
               </Note>
             </Chord>
           <Rest>
-            <lid>228</lid>
             <durationType>quarter</durationType>
             </Rest>
-          </Measure>
-        <Measure number="48">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>230</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="48" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="49">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Rest>
-            <lid>232</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
+            <durationType>whole</durationType>
             </Rest>
-          </Measure>
-        <Measure number="50">
-          <Rest>
-            <lid>234</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="51">
+          </voice>
+        </Measure>
+      <Measure>
+        <voice>
           <Chord>
-            <lid>236</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>237</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2497,10 +1030,8 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>238</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>239</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
@@ -2508,1221 +1039,31 @@
               </Note>
             </Chord>
           <Chord>
-            <lid>240</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>241</lid>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
+          <Text>
+            <text>1:42</text>
+            </Text>
           <Chord>
-            <lid>242</lid>
             <durationType>quarter</durationType>
             <Note>
-              <lid>243</lid>
-              <Text>
-                <lid>244</lid>
-                <align>center,center</align>
-                <text>1:42</text>
-                </Text>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>15</fret>
               <string>4</string>
               </Note>
             </Chord>
-          </Measure>
-        </Staff>
-      <Staff id="2">
-        <Measure number="1">
-          <KeySig>
-            <lid>2</lid>
-            <accidental>0</accidental>
-            </KeySig>
-          <Chord>
-            <lid>6</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>7</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>8</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>9</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>10</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>11</lid>
-              <Text>
-                <lid>12</lid>
-                <align>center,center</align>
-                <text>0:01</text>
-                </Text>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>13</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="2">
-          <Rest>
-            <lid>15</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="2" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="3">
-          <Rest>
-            <lid>17</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="4">
-          <Rest>
-            <lid>19</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="5">
-          <Chord>
-            <lid>21</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>22</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>23</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>24</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>25</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>26</lid>
-              <Text>
-                <lid>27</lid>
-                <align>center,center</align>
-                <text>0:09</text>
-                </Text>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>28</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>29</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="6">
-          <Chord>
-            <lid>31</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>32</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>33</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>34</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>35</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>36</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>37</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="7">
-          <Rest>
-            <lid>39</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="7" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="8">
-          <Rest>
-            <lid>41</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="9">
-          <Rest>
-            <lid>43</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="10">
-          <Chord>
-            <lid>45</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>46</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>47</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>48</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>49</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>50</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>51</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>52</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="11">
-          <Chord>
-            <lid>54</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>55</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>56</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>57</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>58</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>59</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>60</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="12">
-          <Rest>
-            <lid>62</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="12" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="13">
-          <Rest>
-            <lid>64</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="14">
-          <Rest>
-            <lid>66</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="15">
-          <Chord>
-            <lid>68</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>69</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>70</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>71</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>72</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>73</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>74</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>75</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="16">
-          <Chord>
-            <lid>77</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>78</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>79</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>80</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>81</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>82</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>83</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="17">
-          <Rest>
-            <lid>85</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="17" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="18">
-          <Rest>
-            <lid>87</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="19">
-          <Rest>
-            <lid>89</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="20">
-          <Chord>
-            <lid>91</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>92</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>93</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>94</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>95</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>96</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>97</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>98</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="21">
-          <Chord>
-            <lid>100</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>101</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>102</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>103</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>104</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>105</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>106</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="22">
-          <Rest>
-            <lid>108</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="22" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="23">
-          <Rest>
-            <lid>110</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="24">
-          <Rest>
-            <lid>112</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="25">
-          <Chord>
-            <lid>114</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>115</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>116</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>117</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>118</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>119</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>120</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>121</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="26">
-          <Chord>
-            <lid>123</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>124</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>125</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>126</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>127</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>128</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>129</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="27">
-          <Rest>
-            <lid>131</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="27" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="28">
-          <Rest>
-            <lid>133</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="29">
-          <Rest>
-            <lid>135</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="30">
-          <Chord>
-            <lid>137</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>138</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>139</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>140</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>141</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>142</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>143</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>144</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="31">
-          <Chord>
-            <lid>146</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>147</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>148</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>149</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>150</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>151</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>152</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="32">
-          <Rest>
-            <lid>154</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="32" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="33">
-          <Rest>
-            <lid>156</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="34">
-          <Rest>
-            <lid>158</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="35">
-          <Chord>
-            <lid>160</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>161</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>162</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>163</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>164</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>165</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>166</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>167</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="36" len="3/4">
-          <Chord>
-            <lid>169</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>170</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>171</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>172</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>173</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>174</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="37">
-          <Chord>
-            <lid>176</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>177</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>178</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>179</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>180</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>181</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>182</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="38">
-          <Rest>
-            <lid>184</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="38" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="39">
-          <Rest>
-            <lid>186</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="40">
-          <Rest>
-            <lid>188</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="41">
-          <Chord>
-            <lid>190</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>191</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>192</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>193</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>194</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>195</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>196</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>197</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="42">
-          <Chord>
-            <lid>199</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>200</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>201</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>202</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>203</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>204</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>205</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="43">
-          <Rest>
-            <lid>207</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="43" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="44">
-          <Rest>
-            <lid>209</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="45">
-          <Rest>
-            <lid>211</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="46">
-          <Chord>
-            <lid>213</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>214</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>215</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>216</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>217</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>218</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>219</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>220</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        <Measure number="47">
-          <Chord>
-            <lid>222</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>223</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>224</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>225</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>226</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>227</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>5</fret>
-              <string>2</string>
-              </Note>
-            </Chord>
-          <Rest>
-            <lid>228</lid>
-            <durationType>quarter</durationType>
-            </Rest>
-          </Measure>
-        <Measure number="48">
-          <Rest>
-            <lid>230</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="48" len="12/4">
-          <multiMeasureRest>3</multiMeasureRest>
-          <Rest>
-            <durationType>measure</durationType>
-            <duration>12/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="49">
-          <Rest>
-            <lid>232</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="50">
-          <Rest>
-            <lid>234</lid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
-          </Measure>
-        <Measure number="51">
-          <Chord>
-            <lid>236</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>237</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>238</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>239</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>240</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>241</lid>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          <Chord>
-            <lid>242</lid>
-            <durationType>quarter</durationType>
-            <Note>
-              <lid>243</lid>
-              <Text>
-                <lid>244</lid>
-                <align>center,center</align>
-                <text>1:42</text>
-                </Text>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>15</fret>
-              <string>4</string>
-              </Note>
-            </Chord>
-          </Measure>
-        </Staff>
-      <name>S-Gt</name>
-      </Score>
+          <BarLine>
+            <subtype>end</subtype>
+            </BarLine>
+          </voice>
+        </Measure>
+      </Staff>
     </Score>
   </museScore>
