@@ -28,16 +28,14 @@
 #include "modularity/ioc.h"
 #include "actions/iactionsdispatcher.h"
 #include "iinteractive.h"
-#include "io/ifilesystem.h"
-#include "imusesamplerconfiguration.h"
+#include "imusesamplerinfo.h"
 
 namespace mu::musesampler {
 class MuseSamplerActionController : public actions::Actionable, public async::Asyncable
 {
     INJECT(musesampler, actions::IActionsDispatcher, dispatcher)
     INJECT(musesampler, framework::IInteractive, interactive)
-    INJECT(musesampler, io::IFileSystem, fileSystem)
-    INJECT(musesampler, IMuseSamplerConfiguration, configuration)
+    INJECT(musesampler, IMuseSamplerInfo, museSamplerInfo)
 
 public:
     void init();
