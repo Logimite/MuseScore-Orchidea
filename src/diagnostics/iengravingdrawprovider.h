@@ -34,6 +34,7 @@ public:
     virtual ~IEngravingDrawProvider() = default;
 
     virtual Ret genDrawData(const io::path_t& scoresDir, const io::path_t& outDir) = 0;
+    virtual Ret drawDataToPng(const io::path_t& dataFile, const io::path_t& outFile) = 0;
 };
 }
 

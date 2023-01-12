@@ -120,13 +120,13 @@ void AbPaintProvider::paintData(draw::IPaintProviderPtr provider, const draw::Dr
 bool AbPaintProvider::endTarget(bool endDraw)
 {
     bool ok = BufferedPaintProvider::endTarget(endDraw);
-    if (ok && drawData().name == "notationview") {
+    if (ok && drawData()->name == "notationview") {
         m_notationViewDrawData = drawData();
     }
     return ok;
 }
 
-const mu::draw::DrawData& AbPaintProvider::notationViewDrawData() const
+const mu::draw::DrawDataPtr& AbPaintProvider::notationViewDrawData() const
 {
     return m_notationViewDrawData;
 }
