@@ -37,7 +37,7 @@ public:
     DrawDataGenerator() = default;
 
     Ret processDir(const io::path_t& scoreDir, const io::path_t& outDir, const io::path_t& ignoreFile);
-    Ret processFile(const io::path_t& scorePath, const io::path_t& outDir);
+    Ret processFile(const io::path_t& scoreFile, const io::path_t& outFile);
 
     draw::DrawDataPtr genDrawData(const io::path_t& scorePath) const;
     draw::Pixmap genImage(const io::path_t& scorePath) const;
