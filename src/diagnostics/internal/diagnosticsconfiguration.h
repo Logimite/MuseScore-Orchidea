@@ -22,7 +22,7 @@
 #ifndef MU_DIAGNOSTICS_DIAGNOSTICSCONFIGURATION_H
 #define MU_DIAGNOSTICS_DIAGNOSTICSCONFIGURATION_H
 
-#include "idiagnosticsconfiguration.h"
+#include "../idiagnosticsconfiguration.h"
 
 #include "modularity/ioc.h"
 #include "iglobalconfiguration.h"
