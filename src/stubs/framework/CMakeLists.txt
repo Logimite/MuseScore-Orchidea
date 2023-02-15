@@ -18,6 +18,10 @@
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
+if (NOT MUE_BUILD_ACCESSIBILITY_MODULE)
+    add_subdirectory(accessibility)
+endif()
+
 if (NOT MUE_BUILD_AUDIO_MODULE)
     add_subdirectory(audio)
 endif()
