@@ -30,6 +30,10 @@ if (NOT MUE_BUILD_MIDI_MODULE)
     add_subdirectory(midi)
 endif()
 
+if (NOT MUE_BUILD_MPE_MODULE)
+    add_subdirectory(mpe)
+endif()
+
 if (NOT MUE_BUILD_NETWORK_MODULE)
     add_subdirectory(network)
 endif()
