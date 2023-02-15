@@ -26,6 +26,10 @@ if (NOT MUE_BUILD_AUDIO_MODULE)
     add_subdirectory(audio)
 endif()
 
+if (NOT MUE_BUILD_MIDI_MODULE)
+    add_subdirectory(midi)
+endif()
+
 if (NOT MUE_BUILD_NETWORK_MODULE)
     add_subdirectory(network)
 endif()
