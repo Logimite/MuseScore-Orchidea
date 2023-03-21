@@ -44,7 +44,7 @@ class Read302 : public IScoreReader
     INJECT_STATIC(engraving, IEngravingFontsProvider, engravingFonts)
 public:
 
-    Err read(Score* score, XmlReader& e, ReadContext& ctx) override;
+    Err read(Score* score, XmlReader& e, ReadInOutData* out) override;
 
 private:
     static bool readScore302(Score* score, XmlReader& e, ReadContext& ctx);
