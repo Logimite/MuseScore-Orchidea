@@ -26,10 +26,11 @@
 
 namespace mu::engraving {
 class Score;
-
 class ReadContext;
 class XmlReader;
+}
 
+namespace mu::engraving::rw400 {
 class Read400 : public IScoreReader
 {
 public:
