@@ -34,8 +34,8 @@ class ArticulationRW
 public:
     ArticulationRW() = default;
 
-    static void read(Articulation* a, XmlReader& e, ReadContext& ctx);
-    static bool readProperties(Articulation* a, XmlReader& e, ReadContext& ctx);
+    static void read(Articulation* a, XmlReader& xml, ReadContext& ctx);
+    static bool readProperties(Articulation* a, XmlReader& xml, ReadContext& ctx);
 };
 }
 
