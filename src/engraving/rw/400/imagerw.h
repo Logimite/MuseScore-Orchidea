@@ -34,7 +34,7 @@ class ImageRW
 public:
     ImageRW() = default;
 
-    static void read(Image* sym, XmlReader& xml, ReadContext& ctx);
+    static void read(Image* img, XmlReader& xml, ReadContext& ctx);
 };
 }
 
