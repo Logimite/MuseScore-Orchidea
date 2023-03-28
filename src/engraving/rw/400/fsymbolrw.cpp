@@ -24,6 +24,7 @@
 #include "../../libmscore/symbol.h"
 
 #include "../xmlreader.h"
+
 #include "bsymbolrw.h"
 
 using namespace mu::engraving::rw400;
