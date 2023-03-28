@@ -35,6 +35,7 @@ public:
     RestRW() = default;
 
     static void read(Rest* r, XmlReader& xml, ReadContext& ctx);
+    static bool readProperties(Rest* r, XmlReader& xml, ReadContext& ctx);
 };
 }
 
