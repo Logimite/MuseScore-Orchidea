@@ -22,50 +22,29 @@
 #ifndef MU_PROJECT_RECENTSCORESMODEL_H
 #define MU_PROJECT_RECENTSCORESMODEL_H
 
-#include <QAbstractListModel>
+#include "abstractscoresmodel.h"
 
 #include "async/asyncable.h"
 
-#include "modularity/ioc.h"
-#include "actions/iactionsdispatcher.h"
 #include "iprojectconfiguration.h"
 #include "irecentfilescontroller.h"
-#include "iinteractive.h"
-#include "cloud/musescorecom/imusescorecomservice.h"
 
 namespace mu::project {
-class RecentScoresModel : public QAbstractListModel, public async::Asyncable
+class RecentScoresModel : public AbstractScoresModel, public async::Asyncable
 {
     Q_OBJECT
 
-    INJECT(actions::IActionsDispatcher, dispatcher)
     INJECT(IProjectConfiguration, configuration)
     INJECT(IRecentFilesController, recentFilesController)
-    INJECT(framework::IInteractive, interactive)
-    INJECT(cloud::IMuseScoreComService, museScoreComService)
 
 public:
     RecentScoresModel(QObject* parent = nullptr);
 
-    QVariant data(const QModelIndex& index, int role) const override;
-    int rowCount(const QModelIndex& parent = QModelIndex()) const override;
-    QHash<int, QByteArray> roleNames() const override;
-
-    Q_INVOKABLE void addNewScore();
-    Q_INVOKABLE void openScore();
-    Q_INVOKABLE void openRecentScore(const QString& scorePath);
-    Q_INVOKABLE void openScoreManager();
+    void load() override;
 
 private:
-    enum Roles {
-        NameRole = Qt::UserRole + 1,
-        ScoreRole
-    };
-
     void updateRecentScores();
-    void setRecentScores(const QVariantList& recentScores);
-
-    QVariantList m_recentScores;
+    void setRecentScores(const std::vector<QVariantMap>& items);
 };
 }
 
