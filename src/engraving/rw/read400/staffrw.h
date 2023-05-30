@@ -23,22 +23,18 @@
 #define MU_ENGRAVING_STAFFRW_H
 
 #include "readcontext.h"
-#include "../write/writecontext.h"
 
 namespace mu::engraving {
 class XmlReader;
-class XmlWriter;
 class MeasureBase;
 }
 
 namespace mu::engraving::read400 {
-class StaffRW
+class StaffRead
 {
 public:
 
     static void readStaff(Score* score, XmlReader&, ReadContext& ctx);
-    static void writeStaff(const Staff* staff, XmlWriter& xml, write::WriteContext& ctx, MeasureBase* measureStart, MeasureBase* measureEnd,
-                           staff_idx_t staffStart, staff_idx_t staffIdx, bool selectionOnly);
 };
 }
 
