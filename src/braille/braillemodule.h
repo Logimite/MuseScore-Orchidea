@@ -24,12 +24,26 @@
 
 #include "modularity/imodulesetup.h"
 
+namespace mu::engraving {
+class NotationBraille;
+class BrailleConverter;
+class BrailleConfiguration;
+}
+
 namespace mu::braille {
 class BrailleModule : public modularity::IModuleSetup
 {
 public:
     std::string moduleName() const override;
     void resolveImports() override;
+    void registerExports() override;
+    void registerUiTypes() override;
+    void onInit(const framework::IApplication::RunMode& mode) override;
+
+private:
+    std::shared_ptr<engraving::BrailleConfiguration> m_brailleConfiguration;
+    std::shared_ptr<engraving::BrailleConverter> m_brailleConverter;
+    std::shared_ptr<engraving::NotationBraille> m_notationBraille;
 };
 }
 
