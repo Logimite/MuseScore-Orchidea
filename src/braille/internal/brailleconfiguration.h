@@ -19,8 +19,8 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
-#ifndef MU_BRAILLE_NOTATIONCONFIGURATION_H
-#define MU_BRAILLE_NOTATIONCONFIGURATION_H
+#ifndef MU_BRAILLE_BRAILLECONFIGURATION_H
+#define MU_BRAILLE_BRAILLECONFIGURATION_H
 
 #include "async/asyncable.h"
 
@@ -48,4 +48,4 @@ private:
 };
 }
 
-#endif // MU_BRAILLE_NOTATIONCONFIGURATION_H
+#endif // MU_BRAILLE_BRAILLECONFIGURATION_H
