@@ -201,6 +201,8 @@ public:
 
 void TLayout::layoutItem(EngravingItem* item, LayoutContext& ctx)
 {
+    DO_ASSERT(!ctx.conf().isPaletteMode());
+
     bool found = LayoutVisitor::visit(LayoutTypes {}, item, ctx);
     if (!found) {
         LOGE() << "not found in lyaout types item: " << item->typeName();
