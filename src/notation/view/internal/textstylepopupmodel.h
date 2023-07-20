@@ -28,8 +28,14 @@
 namespace mu::notation {
 class TextStylePopupModel : public AbstractElementPopupModel
 {
+    Q_OBJECT
+
+    INJECT(actions::IActionsDispatcher, dispatcher)
+
 public:
     explicit TextStylePopupModel(QObject* parent = nullptr);
+
+    Q_INVOKABLE void insertSpecialCharacters();
 
     Q_INVOKABLE void init() override;
 };
