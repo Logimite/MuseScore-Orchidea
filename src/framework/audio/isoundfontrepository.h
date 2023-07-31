@@ -27,7 +27,7 @@
 #include "types/ret.h"
 #include "async/notification.h"
 
-#include "synthtypes.h"
+#include "soundfonttypes.h"
 
 namespace mu::audio {
 class ISoundFontRepository : MODULE_EXPORT_INTERFACE
