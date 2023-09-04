@@ -200,14 +200,14 @@ double VerticalGapData::addFillSpacing(double step, double maxFill)
     }
     double actStep { ((step + m_fillSpacing / m_factor) > maxFill) ? (maxFill - m_fillSpacing / m_factor) : step };
     double res = addSpacing(actStep);
-                 m_fillSpacing += res * m_factor;
-                              return res;
-                   }
+    m_fillSpacing += res * m_factor;
+    return res;
+}
 
-    void VerticalGapData::setNormalisedSpacing(double newNormalisedSpacing)
-    {
-        m_normalisedSpacing = newNormalisedSpacing;
-    }
+void VerticalGapData::setNormalisedSpacing(double newNormalisedSpacing)
+{
+    m_normalisedSpacing = newNormalisedSpacing;
+}
 
 //---------------------------------------------------------
 //   deleteAll
