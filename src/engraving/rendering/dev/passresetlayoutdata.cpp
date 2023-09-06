@@ -37,7 +37,7 @@ static void resetLayoutData(EngravingItem* item)
     }
 }
 
-void PassResetLayoutData::doRun(Score* score)
+void PassResetLayoutData::doRun(Score* score, LayoutContext&)
 {
     RootItem* rootItem = score->rootItem();
     resetLayoutData(rootItem);
