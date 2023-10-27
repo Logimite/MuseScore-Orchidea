@@ -23,6 +23,7 @@
 #define MU_LOGGER_H
 
 #include "thirdparty/kors_logger/src/logger.h"
+#include "thirdparty/kors_logger/src/logdefdest.h"
 #include "thirdparty/kors_logger/src/log_base.h"
 
 namespace mu::logger {
@@ -30,6 +31,9 @@ using Logger = kors::logger::Logger;
 using Type = kors::logger::Type;
 using Level = kors::logger::Level;
 using Color = kors::logger::Color;
+using LogLayout = kors::logger::LogLayout;
+using ConsoleLogDest = kors::logger::ConsoleLogDest;
+using FileLogDest = kors::logger::FileLogDest;
 }
 
 #endif // MU_LOGGER_H
