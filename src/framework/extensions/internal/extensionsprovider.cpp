@@ -20,3 +20,13 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 #include "extensionsprovider.h"
+
+#include "extensionsloader.h"
+
+using namespace mu::extensions;
+
+ManifestList ExtensionsProvider::manifestList() const
+{
+    ExtensionsLoader loader;
+    return loader.loadManifesList(configure()->defaultPath(), configure()->userPath());
+}
