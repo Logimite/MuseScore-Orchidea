@@ -27,6 +27,7 @@
 
 #include "modularity/ioc.h"
 #include "../iextensionsprovider.h"
+#include "../iextensionsuiengine.h"
 
 namespace mu::extensions {
 class ExtensionBuilder : public QObject
@@ -37,6 +38,7 @@ class ExtensionBuilder : public QObject
     Q_PROPERTY(QObject * contentItem READ contentItem NOTIFY contentItemChanged FINAL)
 
     Inject<IExtensionsProvider> provider;
+    Inject<IExtensionsUiEngine> engine;
 
 public:
     ExtensionBuilder(QObject* parent = nullptr);
