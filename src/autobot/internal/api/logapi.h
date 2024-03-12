@@ -22,7 +22,7 @@
 #ifndef MU_API_LOGAPI_H
 #define MU_API_LOGAPI_H
 
-#include "apiobject.h"
+#include "api/apiobject.h"
 
 namespace mu::api {
 class LogApi : public ApiObject
