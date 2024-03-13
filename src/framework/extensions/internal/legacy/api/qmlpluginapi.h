@@ -33,6 +33,11 @@ public:
     QmlPluginApi(QQuickItem* parent = nullptr);
 
     static void registerQmlTypes();
+
+    void runPlugin() { emit run(); }
+
+signals:
+    void run();
 };
 }
 
