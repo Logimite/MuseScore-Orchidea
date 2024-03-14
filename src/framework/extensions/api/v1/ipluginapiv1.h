@@ -19,8 +19,8 @@
  * You should have received a copy of the GNU General Public License
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
-#ifndef MU_EXTENSIONS_IPLUGINAPIV1_H
-#define MU_EXTENSIONS_IPLUGINAPIV1_H
+#ifndef MU_EXTENSIONS_APIV1_IPLUGINAPIV1_H
+#define MU_EXTENSIONS_APIV1_IPLUGINAPIV1_H
 
 namespace mu::extensions::apiv1 {
 class IPluginApiV1
@@ -33,4 +33,4 @@ public:
 };
 }
 
-#endif // MU_EXTENSIONS_IPLUGINAPIV1_H
+#endif // MU_EXTENSIONS_APIV1_IPLUGINAPIV1_H
