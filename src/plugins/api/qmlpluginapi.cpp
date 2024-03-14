@@ -353,6 +353,10 @@ mu::engraving::Score* PluginAPI::currentScore() const
 
 void PluginAPI::registerQmlTypes()
 {
+#ifdef MUE_DISABLE_PLUGINS_TYPES
+    return;
+#endif
+
     static bool qmlTypesRegistered = false;
     if (qmlTypesRegistered) {
         return;
