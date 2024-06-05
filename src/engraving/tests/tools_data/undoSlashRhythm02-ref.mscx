@@ -642,8 +642,8 @@
               </Note>
             </Chord>
           <Beam>
-            <l1>-10</l1>
-            <l2>-10</l2>
+            <l1>42</l1>
+            <l2>42</l2>
             </Beam>
           <Chord>
             <durationType>eighth</durationType>
@@ -671,8 +671,8 @@
               </Note>
             </Chord>
           <Beam>
-            <l1>-10</l1>
-            <l2>-10</l2>
+            <l1>42</l1>
+            <l2>42</l2>
             </Beam>
           <Chord>
             <durationType>eighth</durationType>
@@ -724,8 +724,8 @@
               </Note>
             </Chord>
           <Beam>
-            <l1>-10</l1>
-            <l2>-10</l2>
+            <l1>42</l1>
+            <l2>42</l2>
             </Beam>
           <Chord>
             <durationType>eighth</durationType>
@@ -753,8 +753,8 @@
               </Note>
             </Chord>
           <Beam>
-            <l1>-10</l1>
-            <l2>-10</l2>
+            <l1>42</l1>
+            <l2>42</l2>
             </Beam>
           <Chord>
             <durationType>eighth</durationType>
@@ -890,8 +890,8 @@
               </Note>
             </Chord>
           <Beam>
-            <l1>18</l1>
-            <l2>18</l2>
+            <l1>50</l1>
+            <l2>50</l2>
             </Beam>
           <Chord>
             <durationType>eighth</durationType>
@@ -919,8 +919,8 @@
               </Note>
             </Chord>
           <Beam>
-            <l1>18</l1>
-            <l2>18</l2>
+            <l1>50</l1>
+            <l2>50</l2>
             </Beam>
           <Chord>
             <durationType>eighth</durationType>
