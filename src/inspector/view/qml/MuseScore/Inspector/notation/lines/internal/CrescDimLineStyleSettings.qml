@@ -93,10 +93,4 @@ Column {
         navigationPanel: root.navigationPanel
         navigationRowStart: hooksSection.navigationRowEnd + 1
     }
-
-    SeparatorLine { anchors.margins: -12; visible: placementSection.visible }
-
-    VoicesAndPositionSection {
-        model: root.model
-    }
 }
