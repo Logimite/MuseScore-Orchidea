@@ -34,9 +34,9 @@ RowLayout {
     property bool inPercentage: false
 
     StyledTextLabel {
-        Layout.fillWidth: true
         id: optionLabel
         horizontalAlignment: Text.AlignLeft
+        Layout.minimumWidth: 120
         text: label
     }
 
@@ -55,6 +55,10 @@ RowLayout {
         onValueEdited: function(newValue) {
             styleItem.value = inPercentage ? newValue / 100 : newValue
         }
+    }
+
+    Item {
+        Layout.fillWidth: true
     }
 
     FlatButton {
