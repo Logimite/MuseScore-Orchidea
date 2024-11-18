@@ -34,6 +34,13 @@ class SystemObjectsLayerTreeItem : public AbstractLayoutPanelTreeItem
 public:
     SystemObjectsLayerTreeItem(notation::IMasterNotationPtr masterNotation, notation::INotationPtr notation, QObject* parent);
 
-    void init(const mu::engraving::Staff* staff, bool isTopLayer);
+    void init(const mu::engraving::Staff* staff, bool isTopLayer = false);
+
+    const mu::engraving::Staff* staff() const;
+
+    Q_INVOKABLE QString staffId() const;
+
+private:
+    const mu::engraving::Staff* m_staff = nullptr;
 };
 }
