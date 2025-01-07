@@ -55,6 +55,6 @@ public:
     };
 
 private:
-    std::unordered_map<mu::engraving::track_idx_t, std::map<int, std::unordered_map<int /*pitch*/, ImportedBendInfo> > > m_bendInfoForNote;
+    std::unordered_map<mu::engraving::track_idx_t, std::map<int, std::map<int /*pitch*/, ImportedBendInfo> > > m_bendInfoForNote;
 };
 } // mu::iex::guitarpro
