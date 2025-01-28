@@ -31,10 +31,7 @@ class VstView : public QQuickItem, public Steinberg::IPlugFrame
 {
     Q_OBJECT
     Q_PROPERTY(int instanceId READ instanceId WRITE setInstanceId NOTIFY instanceIdChanged FINAL)
-
-    Q_PROPERTY(QString resourceId READ resourceId WRITE setResourceId NOTIFY resourceIdChanged)
-    Q_PROPERTY(int trackId READ trackId WRITE setTrackId NOTIFY trackIdChanged)
-    Q_PROPERTY(int chainOrder READ chainOrder WRITE setChainOrder NOTIFY chainOrderChanged)
+    Q_PROPERTY(QString title READ title NOTIFY titleChanged FINAL)
 
     muse::Inject<IVstInstancesRegister> instancesRegister;
 
@@ -46,41 +43,26 @@ public:
     int instanceId() const;
     void setInstanceId(int newInstanceId);
 
-    QString resourceId() const;
-    void setResourceId(const QString &newResourceId);
-
-    int trackId() const;
-    void setTrackId(int newTrackId);
-
-    int chainOrder() const;
-    void setChainOrder(int newChainOrder);
-
     Q_INVOKABLE void init();
 
     // IPlugFrame
     Steinberg::tresult resizeView(Steinberg::IPlugView* view, Steinberg::ViewRect* newSize) override;
     // ----------
 
+    QString title() const;
+
 signals:
     void instanceIdChanged();
-
-    void resourceIdChanged();
-
-    void trackIdChanged();
-
-    void chainOrderChanged();
+    void titleChanged();
 
 private:
 
     void updateViewGeometry();
 
     int m_instanceId = -1;
-    QString m_resourceId;
-    int m_trackId = -1;
-    int m_chainOrder = 0;
-
     IVstPluginInstancePtr m_instance;
     PluginViewPtr m_view;
+    QString m_title;
 };
 }
 
