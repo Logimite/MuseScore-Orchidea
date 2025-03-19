@@ -21,6 +21,8 @@
  */
 #pragma once
 
+#include "types/ret.h"
+
 #include "modularity/imoduleinterface.h"
 
 namespace mu::musesounds {
