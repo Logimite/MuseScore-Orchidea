@@ -30,8 +30,8 @@ class INotationSelectionFilter
 public:
     virtual ~INotationSelectionFilter() = default;
 
-    virtual bool isSelectionTypeFiltered(const SelectionFilterType& type) const = 0;
-    virtual void setSelectionTypeFiltered(const SelectionFilterType& type, bool filtered) = 0;
+    virtual bool isSelectionTypeFiltered(const SelectionFilterTypesVariant& variant) const = 0;
+    virtual void setSelectionTypeFiltered(const SelectionFilterTypesVariant& variant, bool filtered) = 0;
 };
 
 using INotationSelectionFilterPtr = std::shared_ptr<INotationSelectionFilter>;
