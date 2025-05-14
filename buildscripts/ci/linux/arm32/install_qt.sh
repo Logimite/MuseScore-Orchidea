@@ -63,7 +63,7 @@ fi
 
 export QT_SELECT=qt6
 echo export QT_SELECT=qt6 >>${ENV_FILE}
-echo export QT_PATH="${qt_dir}" >>${ENV_FILE}
+echo export QT_ROOT_DIR="${qt_dir}" >>${ENV_FILE}
 echo export QT_PLUGIN_PATH="${qt_dir}/plugins" >>${ENV_FILE}
 echo export QML2_IMPORT_PATH="${qt_dir}/qml" >>${ENV_FILE}
 # explicitly set QMAKE path for linuxdeploy-plugin-qt
