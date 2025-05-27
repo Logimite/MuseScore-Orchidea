@@ -29,6 +29,7 @@ class WebBridgeModule : public muse::modularity::IModuleSetup
 public:
 
     std::string moduleName() const override;
+    void registerExports() override;
     void onStartApp() override;
 };
 }
