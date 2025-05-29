@@ -44,8 +44,6 @@ void WebBridgeModule::registerExports()
     ioc()->unregister<muse::io::IFileSystem>(moduleName());
     ioc()->registerExport<muse::io::IFileSystem>(moduleName(), new MemFileSystem());
 #endif
-
-
 }
 
 void WebBridgeModule::onStartApp()
