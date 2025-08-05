@@ -99,6 +99,7 @@
             </Tempo>
           <Chord>
             <eid>J_J</eid>
+            <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
             <grace8after/>
             <noStem>1</noStem>
@@ -178,6 +179,7 @@
             </Chord>
           <Chord>
             <eid>R_R</eid>
+            <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
             <grace8after/>
             <noStem>1</noStem>
@@ -267,6 +269,7 @@
             </Chord>
           <Chord>
             <eid>b_b</eid>
+            <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
             <grace8after/>
             <noStem>1</noStem>
@@ -355,6 +358,7 @@
             </Chord>
           <Chord>
             <eid>l_l</eid>
+            <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
             <grace8after/>
             <noStem>1</noStem>
@@ -452,6 +456,7 @@
           <Chord>
             <eid>v_v</eid>
             <linkedTo>J_J</linkedTo>
+            <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
             <grace8after/>
             <noStem>1</noStem>
@@ -549,6 +554,7 @@
           <Chord>
             <eid>5_5</eid>
             <linkedTo>R_R</linkedTo>
+            <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
             <grace8after/>
             <noStem>1</noStem>
@@ -657,6 +663,7 @@
           <Chord>
             <eid>FB_FB</eid>
             <linkedTo>b_b</linkedTo>
+            <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
             <grace8after/>
             <noStem>1</noStem>
@@ -760,6 +767,7 @@
           <Chord>
             <eid>QB_QB</eid>
             <linkedTo>l_l</linkedTo>
+            <BeamMode>no</BeamMode>
             <durationType>eighth</durationType>
             <grace8after/>
             <noStem>1</noStem>
