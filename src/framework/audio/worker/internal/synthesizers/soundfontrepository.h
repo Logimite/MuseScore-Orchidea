@@ -22,20 +22,17 @@
 #ifndef MUSE_AUDIO_SOUNDFONTREPOSITORY_H
 #define MUSE_AUDIO_SOUNDFONTREPOSITORY_H
 
-#include "global/modularity/ioc.h"
-#include "global/iinteractive.h"
-#include "global/io/ifilesystem.h"
 #include "global/async/asyncable.h"
 
+#include "global/modularity/ioc.h"
+#include "audio/common/rpc/irpcchannel.h"
+
 #include "../../isoundfontrepository.h"
-#include "iaudioconfiguration.h"
 
 namespace muse::audio::synth {
 class SoundFontRepository : public ISoundFontRepository, public Injectable, public async::Asyncable
 {
-    Inject<IInteractive> interactive = { this };
-    Inject<IAudioConfiguration> configuration = { this };
-    Inject<io::IFileSystem> fileSystem = { this };
+    Inject<rpc::IRpcChannel> channel;
 
 public:
     SoundFontRepository(const modularity::ContextPtr& iocCtx)
@@ -47,16 +44,10 @@ public:
     const SoundFontsMap& soundFonts() const override;
     async::Notification soundFontsChanged() const override;
 
-    void addSoundFont(const SoundFontPath& path) override;
-
 private:
 
-    Ret doAddSoundFont(const SoundFontPath& src, const SoundFontPath& dst);
-
-    void loadSoundFonts();
-    void loadSoundFont(const SoundFontPath& path, const SoundFontsMap& oldSoundFonts = {});
-
-    RetVal<SoundFontPath> resolveInstallationPath(const SoundFontPath& path) const;
+    void addSoundFont(const SoundFontPath& path);
+    void loadSoundFonts(const SoundFontPaths& paths);
 
     SoundFontPaths m_soundFontPaths;
     SoundFontsMap m_soundFonts;

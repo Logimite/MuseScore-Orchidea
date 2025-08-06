@@ -39,8 +39,6 @@ public:
     virtual const SoundFontPaths& soundFontPaths() const = 0;
     virtual const SoundFontsMap& soundFonts() const = 0;
     virtual async::Notification soundFontsChanged() const = 0;
-
-    virtual void addSoundFont(const SoundFontPath& path) = 0;
 };
 }
 
