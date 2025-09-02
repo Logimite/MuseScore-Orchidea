@@ -20,10 +20,19 @@
  * along with this program.  If not, see <https://www.gnu.org/licenses/>.
  */
 
-#include "log.h"
+#include "webworkerapi.h"
+
+using namespace web::worker;
 
 extern "C" {
-void init(unsigned int len)
+int main()
 {
+    // noop
+    return 0;
+}
+
+void Init(unsigned int)
+{
+    WebWorkerApi::instance()->init();
 }
 }
