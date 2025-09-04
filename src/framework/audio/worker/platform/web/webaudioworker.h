@@ -33,6 +33,7 @@ class IRpcChannel;
 }
 
 namespace muse::audio::worker {
+//! NOTE This is a wrapper for Web Worker, communicates via RPC
 class WebAudioWorker : public IAudioWorker
 {
 public:
