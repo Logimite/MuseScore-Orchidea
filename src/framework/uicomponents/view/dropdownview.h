@@ -21,12 +21,12 @@
  */
 #pragma once
 
-#include "windowview.h"
+#include "popupview.h"
 
 class QQuickCloseEvent;
 
 namespace muse::uicomponents {
-class DropdownView : public WindowView
+class DropdownView : public PopupView
 {
     Q_OBJECT
 
